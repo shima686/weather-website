@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """
-北京 16 区天气数据抓取脚本
+全国天气数据抓取脚本
 ------------------------------------------------
+覆盖全国 34 个省级行政区中心城市（直辖市 / 省会 / 自治区首府 / 中国香港 / 中国澳门 / 台北）。
 默认数据源：Open-Meteo（免费、无需 API Key）
 可选数据源：和风天气（设置 QWEATHER_KEY 环境变量后启用）
 
-输出：data/weather.json —— 结构与前端 index.html 的 makeData() 兼容。
+输出：data/weather.json —— 结构与前端 index.html 兼容（字段名 districts 保持不变）。
 
 用法：
     python scripts/fetch_weather.py
@@ -24,24 +25,43 @@ from datetime import datetime, timedelta, timezone
 
 BEIJING_TZ = timezone(timedelta(hours=8))
 
-# 与前端 index.html 保持一致的 16 区坐标（近似 GCJ-02 / 用于天气查询）
+# 全国 34 个省级行政区中心城市坐标（用于天气查询与地图标记）
+# 含 4 直辖市、27 省会/自治区首府、中国香港、中国澳门、台北
 DISTRICTS = [
-    {"name": "东城区", "lat": 39.9289, "lng": 116.4166},
-    {"name": "西城区", "lat": 39.9152, "lng": 116.3556},
-    {"name": "朝阳区", "lat": 39.9824, "lng": 116.4864},
-    {"name": "海淀区", "lat": 39.9594, "lng": 116.2988},
-    {"name": "丰台区", "lat": 39.8636, "lng": 116.2863},
-    {"name": "石景山区", "lat": 39.9053, "lng": 116.2239},
-    {"name": "通州区", "lat": 39.9026, "lng": 116.6587},
-    {"name": "顺义区", "lat": 40.1301, "lng": 116.6536},
-    {"name": "昌平区", "lat": 40.2181, "lng": 116.2312},
-    {"name": "大兴区", "lat": 39.7268, "lng": 116.3382},
-    {"name": "怀柔区", "lat": 40.3160, "lng": 116.6314},
-    {"name": "平谷区", "lat": 40.1424, "lng": 117.1245},
-    {"name": "密云区", "lat": 40.3765, "lng": 116.8384},
-    {"name": "延庆区", "lat": 40.4563, "lng": 115.9746},
-    {"name": "门头沟区", "lat": 39.9405, "lng": 116.0463},
-    {"name": "房山区", "lat": 39.7464, "lng": 116.1430},
+    {"name": "北京", "lat": 39.9042, "lng": 116.4074},
+    {"name": "天津", "lat": 39.3434, "lng": 117.3616},
+    {"name": "上海", "lat": 31.2304, "lng": 121.4737},
+    {"name": "重庆", "lat": 29.5630, "lng": 106.5516},
+    {"name": "石家庄", "lat": 38.0428, "lng": 114.5149},
+    {"name": "太原", "lat": 37.8706, "lng": 112.5489},
+    {"name": "呼和浩特", "lat": 40.8426, "lng": 111.7492},
+    {"name": "沈阳", "lat": 41.8057, "lng": 123.4315},
+    {"name": "长春", "lat": 43.8171, "lng": 125.3235},
+    {"name": "哈尔滨", "lat": 45.8038, "lng": 126.5349},
+    {"name": "南京", "lat": 32.0603, "lng": 118.7969},
+    {"name": "杭州", "lat": 30.2741, "lng": 120.1551},
+    {"name": "合肥", "lat": 31.8206, "lng": 117.2272},
+    {"name": "福州", "lat": 26.0745, "lng": 119.2965},
+    {"name": "南昌", "lat": 28.6829, "lng": 115.8582},
+    {"name": "济南", "lat": 36.6512, "lng": 117.1201},
+    {"name": "郑州", "lat": 34.7466, "lng": 113.6254},
+    {"name": "武汉", "lat": 30.5928, "lng": 114.3055},
+    {"name": "长沙", "lat": 28.2282, "lng": 112.9388},
+    {"name": "广州", "lat": 23.1291, "lng": 113.2644},
+    {"name": "南宁", "lat": 22.8170, "lng": 108.3665},
+    {"name": "海口", "lat": 20.0442, "lng": 110.1999},
+    {"name": "成都", "lat": 30.5728, "lng": 104.0668},
+    {"name": "贵阳", "lat": 26.6470, "lng": 106.6302},
+    {"name": "昆明", "lat": 25.0389, "lng": 102.7183},
+    {"name": "拉萨", "lat": 29.6520, "lng": 91.1721},
+    {"name": "西安", "lat": 34.3416, "lng": 108.9398},
+    {"name": "兰州", "lat": 36.0611, "lng": 103.8343},
+    {"name": "西宁", "lat": 36.6171, "lng": 101.7782},
+    {"name": "银川", "lat": 38.4872, "lng": 106.2309},
+    {"name": "乌鲁木齐", "lat": 43.8256, "lng": 87.6168},
+    {"name": "中国香港", "lat": 22.3193, "lng": 114.1694},
+    {"name": "中国澳门", "lat": 22.1987, "lng": 113.5439},
+    {"name": "台北", "lat": 25.0330, "lng": 121.5654},
 ]
 
 # WMO weather code -> 展示信息
@@ -91,7 +111,7 @@ def http_get_json(url, retries=3, timeout=20):
     last = None
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "BJ-Weather-Bot/1.0"})
+            req = urllib.request.Request(url, headers={"User-Agent": "CN-Weather-Bot/1.0"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except Exception as exc:  # noqa: BLE001
@@ -101,7 +121,7 @@ def http_get_json(url, retries=3, timeout=20):
 
 
 def fetch_open_meteo():
-    """批量拉取 16 区的实况 / 逐小时 / 7日 / 空气质量，一次请求完成。"""
+    """批量拉取全国 34 城的实况 / 逐小时 / 7日 / 空气质量。"""
     lats = ",".join(str(d["lat"]) for d in DISTRICTS)
     lons = ",".join(str(d["lng"]) for d in DISTRICTS)
 
@@ -272,7 +292,7 @@ def main():
     with open(out_path, "w", encoding="utf-8") as fh:
         json.dump(output, fh, ensure_ascii=False, indent=2)
 
-    print("[OK] 数据源=%s 区域数=%d 时间=%s" % (source, len(districts), output["updated_at"]))
+    print("[OK] 数据源=%s 城市数=%d 时间=%s" % (source, len(districts), output["updated_at"]))
     print("[OK] 已写入 %s" % out_path)
 
 

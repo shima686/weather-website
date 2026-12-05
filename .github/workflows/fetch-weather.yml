@@ -1,4 +1,4 @@
-name: 抓取北京天气数据
+name: 抓取全国天气数据
 
 on:
   schedule:
