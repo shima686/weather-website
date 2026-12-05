@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>北京天气</title>
+<title>北京天气 - 北京市气象信息服务平台</title>
 <script type="text/javascript">
   window._TMapSecurityConfig = {
     serviceHost: 'http://127.0.0.1:__WB_HTTP_PORT__/_TMapService/_wbt/__WB_TMAP_SECRET__',
@@ -12,131 +12,175 @@
 <script src="https://map.qq.com/api/gljs?v=1.exp"></script>
 <style>
   :root{
-    --text:#1e293b; --muted:#64748b; --card:#ffffff; --line:#e2e8f0;
-    --tbar:linear-gradient(90deg,#60a5fa,#f59e0b,#ef4444);
+    --nav-a:#1b5aa8; --nav-b:#123f7a;
+    --accent:#1668b8; --accent-d:#0d4f92; --accent-l:#e7f1fb;
+    --bg:#eef2f7; --card:#ffffff; --surface:#f6f9fc;
+    --text:#1f2937; --muted:#6b7c93; --line:#dde5ef;
+    --status-bg:#e3eefb; --status-bd:#c3ddf7; --status-tx:#1e4e8c;
     --err-bg:#fee2e2; --err-bd:#fecaca; --err-tx:#991b1b;
     --alert-bg:#fef2f2; --alert-bd:#fecaca; --alert-tx:#991b1b; --alert-edge:#dc2626;
-  }
-  body[data-theme="rain"]{
-    --primary:#2563eb; --primary-d:#1d4ed8; --primary-l:#dbeafe;
-    --bg:#eef4fc; --surface:#f8fafc;
-    --header-a:#2563eb; --header-b:#3b82f6;
-    --status-bg:#e0edff; --status-bd:#bfdbfe; --status-tx:#1e40af;
-    --shadow:0 4px 20px rgba(37,99,235,.08);
+    --tbar:linear-gradient(90deg,#60a5fa,#f59e0b,#ef4444);
+    --shadow:0 1px 3px rgba(15,42,80,.06);
   }
   body[data-theme="sunny"]{
-    --primary:#ea580c; --primary-d:#c2410c; --primary-l:#ffedd5;
-    --bg:#fff7ed; --surface:#fffaf3;
-    --header-a:#f59e0b; --header-b:#ea580c;
+    --nav-a:#d97706; --nav-b:#a85010; --accent:#ea580c; --accent-d:#9a3412; --accent-l:#fff3e6;
+    --bg:#fff7ed; --surface:#fffaf3; --line:#f6dcc0;
     --status-bg:#fff1dc; --status-bd:#fed7aa; --status-tx:#9a3412;
-    --shadow:0 4px 20px rgba(234,88,12,.10);
+  }
+  body[data-theme="rain"]{
+    --nav-a:#1b5aa8; --nav-b:#123f7a; --accent:#1668b8; --accent-d:#0d4f92; --accent-l:#e7f1fb;
+    --bg:#eef2f7; --surface:#f6f9fc; --line:#dde5ef;
+    --status-bg:#e3eefb; --status-bd:#c3ddf7; --status-tx:#1e4e8c;
   }
   body[data-theme="snow"]{
-    --primary:#0891b2; --primary-d:#0e7490; --primary-l:#cffafe;
-    --bg:#f0f9ff; --surface:#f8fcff;
-    --header-a:#06b6d4; --header-b:#0284c7;
+    --nav-a:#0e7490; --nav-b:#075985; --accent:#0891b2; --accent-d:#075985; --accent-l:#e0f2fe;
+    --bg:#f0f9ff; --surface:#f8fcff; --line:#c9e8f5;
     --status-bg:#e0f2fe; --status-bd:#bae6fd; --status-tx:#075985;
-    --shadow:0 4px 20px rgba(8,145,178,.10);
   }
   body[data-theme="cloudy"]{
-    --primary:#64748b; --primary-d:#475569; --primary-l:#e2e8f0;
-    --bg:#f1f5f9; --surface:#f8fafc;
-    --header-a:#64748b; --header-b:#475569;
+    --nav-a:#475569; --nav-b:#334155; --accent:#64748b; --accent-d:#334155; --accent-l:#eef2f6;
+    --bg:#f1f5f9; --surface:#f8fafc; --line:#dbe2ea;
     --status-bg:#e2e8f0; --status-bd:#cbd5e1; --status-tx:#334155;
-    --shadow:0 4px 20px rgba(100,116,139,.10);
   }
   body[data-theme="night"]{
-    --primary:#818cf8; --primary-d:#a5b4fc; --primary-l:#312e81;
-    --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --line:#334155;
-    --surface:#0f172a; --tbar:linear-gradient(90deg,#3b82f6,#a16207,#b91c1c);
-    --header-a:#1e1b4b; --header-b:#312e81;
+    --nav-a:#1e293b; --nav-b:#0f172a; --accent:#818cf8; --accent-d:#a5b4fc; --accent-l:#312e81;
+    --bg:#0f172a; --card:#1e293b; --surface:#162032; --text:#e2e8f0; --muted:#94a3b8; --line:#334155;
     --status-bg:#1e293b; --status-bd:#334155; --status-tx:#a5b4fc;
     --err-bg:#450a0a; --err-bd:#7f1d1d; --err-tx:#fca5a5;
     --alert-bg:#450a0a; --alert-bd:#7f1d1d; --alert-tx:#fca5a5; --alert-edge:#ef4444;
-    --shadow:0 4px 20px rgba(0,0,0,.25);
+    --tbar:linear-gradient(90deg,#3b82f6,#a16207,#b91c1c);
+    --shadow:0 1px 3px rgba(0,0,0,.3);
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding-bottom:40px;transition:background .3s,color .3s}
-  header{background:linear-gradient(135deg,var(--header-a),var(--header-b));color:#fff;padding:22px 20px 26px;transition:background .3s}
-  .head-inner{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
-  .brand h1{font-size:23px;font-weight:600}
-  .brand p{font-size:13px;opacity:.85;margin-top:3px}
-  .controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-  .controls select,.controls input,.controls button{height:38px;border:none;border-radius:9px;padding:0 12px;font-size:14px;outline:none;background:#fff;color:#1e293b}
-  .controls select{min-width:108px;cursor:pointer}
-  .controls input{width:140px}
-  .controls button{background:rgba(255,255,255,.2);color:#fff;cursor:pointer;transition:background .2s;font-weight:500}
-  .controls button:hover{background:rgba(255,255,255,.32)}
-  .theme-switch{display:flex;align-items:center;gap:5px;background:rgba(255,255,255,.16);border-radius:10px;padding:4px}
-  .theme-switch button{height:30px;padding:0 10px;font-size:12px;border-radius:7px;background:transparent;color:rgba(255,255,255,.9)}
-  .theme-switch button:hover{background:rgba(255,255,255,.22)}
-  .theme-switch button.active{background:#fff;color:var(--header-a);font-weight:600}
-  .status-bar{max-width:1120px;margin:14px auto 0;padding:10px 14px;background:var(--status-bg);border:1px solid var(--status-bd);border-radius:10px;color:var(--status-tx);font-size:12px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  body{font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;background:var(--bg);color:var(--text);font-size:13px;line-height:1.55;padding-bottom:28px;transition:background .3s,color .3s}
+
+  /* 顶部白色 masthead */
+  .site-header{background:#fff;border-bottom:1px solid var(--line)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+  .masthead{height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:11px;flex:none}
+  .brand-mark{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#fbbf24,#f59e0b);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 3px #fff7ed}
+  .brand-mark svg{width:26px;height:26px}
+  .brand h1{font-size:24px;font-weight:700;color:var(--accent-d);letter-spacing:1px;line-height:1.15}
+  .brand p{font-size:11px;color:var(--muted);letter-spacing:2px}
+  .mast-meta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:flex-end}
+  .date-line{font-size:12px;color:var(--muted)}
+  .date-line b{color:var(--text);font-weight:600}
+  .date-line .sp{margin:0 8px;color:#cbd5e1}
+  .date-line a{color:var(--muted);text-decoration:none}
+  .date-line a:hover{color:var(--accent)}
+  .theme-switch{display:flex;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:2px}
+  .theme-switch button{border:0;background:transparent;color:var(--muted);font-size:11px;padding:4px 8px;border-radius:3px;cursor:pointer;font-family:inherit;white-space:nowrap}
+  .theme-switch button:hover{background:var(--accent-l);color:var(--accent-d)}
+  .theme-switch button.active{background:var(--accent);color:#fff;font-weight:600}
+
+  /* 深蓝主导航 */
+  .main-nav{background:linear-gradient(90deg,var(--nav-a),var(--nav-b));color:#fff}
+  .nav-inner{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .nav-links{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+  .nav-links a{color:rgba(255,255,255,.86);text-decoration:none;font-size:13px;padding:12px 13px;display:block}
+  .nav-links a:hover,.nav-links a.on{background:rgba(0,0,0,.16);color:#fff;font-weight:600}
+  .nav-tools{display:flex;align-items:center;gap:7px;padding:6px 0}
+  .nav-tools select,.nav-tools input,.nav-tools button{height:30px;border:1px solid rgba(255,255,255,.35);border-radius:3px;padding:0 9px;font-size:12px;font-family:inherit;outline:none;background:rgba(255,255,255,.12);color:#fff}
+  .nav-tools select{min-width:92px;cursor:pointer}
+  .nav-tools select option{color:#1f2937}
+  .nav-tools input{width:120px}
+  .nav-tools input::placeholder{color:rgba(255,255,255,.65)}
+  .nav-tools button{background:#fff;color:var(--nav-b);font-weight:600;cursor:pointer}
+  .nav-tools button:hover{background:var(--accent-l)}
+
+  /* 状态与预警条 */
+  .status-bar{margin:12px 0 0;padding:8px 12px;background:var(--status-bg);border:1px solid var(--status-bd);border-radius:3px;color:var(--status-tx);font-size:12px;display:flex;align-items:center;gap:10px}
   .status-bar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#22c55e;margin-right:5px}
   .status-bar.is-error{background:var(--err-bg);border-color:var(--err-bd);color:var(--err-tx)}
-  .status-bar .err{color:var(--err-tx)}
-  .alert-bar{max-width:1120px;margin:14px auto 0;padding:11px 16px;background:var(--alert-bg);border:1px solid var(--alert-bd);border-left:4px solid var(--alert-edge);border-radius:10px;color:var(--alert-tx);font-size:13px;display:none}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-  .grid{display:grid;gap:16px}
-  .now-grid{grid-template-columns:1.4fr 1fr;margin-top:20px}
-  .card{background:var(--card);border-radius:16px;padding:20px;box-shadow:var(--shadow);border:1px solid var(--line);position:relative;overflow:hidden;transition:background .3s,border-color .3s}
-  .card h2{font-size:15px;font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:8px}
-  .card h2::before{content:"";width:4px;height:15px;background:var(--primary);border-radius:3px}
-  .now-main{display:flex;align-items:center;gap:18px}
-  .now-icon{width:88px;height:88px;flex:none}
-  .now-temp{font-size:58px;font-weight:300;line-height:1}
-  .now-temp sup{font-size:24px;vertical-align:top}
-  .now-cond{font-size:17px;font-weight:500;margin-top:4px}
-  .now-sub{font-size:13px;color:var(--muted);margin-top:5px}
-  .metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:center}
-  .metric{background:var(--surface);border-radius:11px;padding:10px 12px}
-  .metric .k{font-size:12px;color:var(--muted)}
-  .metric .v{font-size:18px;font-weight:600;margin-top:2px}
-  .metric .v small{font-size:12px;font-weight:400;color:var(--muted)}
-  .chart-grid{grid-template-columns:1.5fr 1fr;margin-top:16px}
+  .alert-bar{margin:10px 0 0;padding:9px 13px;background:var(--alert-bg);border:1px solid var(--alert-bd);border-left:4px solid var(--alert-edge);border-radius:3px;color:var(--alert-tx);font-size:12px;display:none}
+
+  /* 两栏内容 */
+  .content-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;margin-top:14px;align-items:start}
+  .main-col,.side-col{min-width:0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:14px 16px;margin-bottom:14px;box-shadow:var(--shadow);transition:background .3s,border-color .3s}
+  .card h2{font-size:15px;font-weight:700;line-height:1.2;margin-bottom:12px;padding-left:9px;border-left:3px solid var(--accent);display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .card h2 .sub{font-size:11px;color:var(--muted);font-weight:400}
+  .card h2 .more{font-size:11px;color:var(--muted);font-weight:400;text-decoration:none}
+  .card h2 .more:hover{color:var(--accent)}
+
+  /* 实况 */
+  .now-main{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .now-icon{width:84px;height:84px;flex:none}
+  .now-info{min-width:150px}
+  .now-temp{font-size:54px;font-weight:300;line-height:1;color:var(--text)}
+  .now-temp sup{font-size:22px;vertical-align:top}
+  .now-cond{font-size:15px;font-weight:600;margin-top:5px}
+  .now-sub{font-size:12px;color:var(--muted);margin-top:3px}
+  .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;flex:1;min-width:240px}
+  .metric{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:8px 10px}
+  .metric .k{font-size:11px;color:var(--muted)}
+  .metric .v{font-size:16px;font-weight:600;margin-top:1px}
+  .metric .v small{font-size:11px;font-weight:400;color:var(--muted)}
+
+  /* 图表与预报 */
   svg.chart{width:100%;height:auto;display:block}
-  .daily-row{display:grid;grid-template-columns:64px 40px 1fr 90px;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .daily-row{display:grid;grid-template-columns:62px 30px 1fr 92px;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:12px}
   .daily-row:last-child{border-bottom:none}
-  .daily-row .d{font-size:13px;color:var(--muted)}
-  .daily-row .ic{width:30px;height:30px}
-  .daily-row .st{font-size:13px}
-  .trange{display:flex;align-items:center;gap:8px;font-size:13px}
-  .tbar{flex:1;height:5px;border-radius:4px;background:var(--tbar)}
+  .daily-row .d{color:var(--muted)}
+  .daily-row .ic{width:28px;height:28px}
+  .trange{display:flex;align-items:center;gap:6px;font-size:12px}
+  .tbar{flex:1;height:4px;border-radius:3px;background:var(--tbar)}
   .tmin{color:#3b82f6}.tmax{color:#ef4444;font-weight:600}
-  .info-grid{grid-template-columns:1fr 1fr;margin-top:16px}
-  .aqi-num{font-size:52px;font-weight:300;line-height:1}
-  .aqi-badge{display:inline-block;padding:3px 12px;border-radius:20px;color:#fff;font-size:13px;font-weight:500;margin-top:6px}
-  .aqi-desc{font-size:13px;color:var(--muted);margin-top:10px}
-  .pollutants{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-  .pollutants span{background:var(--surface);border-radius:8px;padding:6px 10px;font-size:12px;color:var(--muted)}
-  .pollutants b{color:var(--text);font-size:14px}
-  .idx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .idx{background:var(--surface);border-radius:11px;padding:11px;text-align:center}
-  .idx .n{font-size:12px;color:var(--muted)}
-  .idx .lv{font-size:15px;font-weight:600;color:var(--primary-d);margin:3px 0}
-  .idx .t{font-size:11px;color:var(--muted);line-height:1.35}
-  .map-card{margin-top:16px}
-  #map{width:100%;height:420px;border-radius:12px;background:var(--surface)}
-  .map-note{font-size:12px;color:var(--muted);margin-top:9px}
-  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:26px;line-height:1.8}
-  @media(max-width:820px){
-    .now-grid,.chart-grid,.info-grid{grid-template-columns:1fr}
-    .controls{width:100%}.controls input{flex:1}
-    .now-temp{font-size:48px}.now-icon{width:72px;height:72px}
+
+  /* 侧栏「我的天气」 */
+  .side-card{padding:14px}
+  .side-city{font-size:14px;font-weight:600;color:var(--accent-d);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  .mini-wrap{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:8px 6px 4px}
+  #miniChart{width:100%;height:auto;display:block}
+  .side-days{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;margin:10px 0;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sd{text-align:center;font-size:11px;color:var(--muted)}
+  .sd svg{display:block;margin:0 auto 2px}
+  .sd b{display:block;color:var(--text);font-size:12px;font-weight:600}
+  .sd span{font-size:10px;color:var(--muted)}
+  .side-aqi{display:flex;align-items:flex-end;gap:12px;padding:10px 0 8px}
+  .aqi-num{font-size:42px;font-weight:300;line-height:1;color:var(--accent-d)}
+  .aqi-badge{display:inline-block;padding:2px 10px;border-radius:20px;color:#fff;font-size:11px;font-weight:600;margin-top:4px}
+  .aqi-desc{font-size:11px;color:var(--muted);line-height:1.6}
+  .pollutants{display:flex;gap:6px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .pollutants span{flex:1;background:var(--surface);border-radius:3px;padding:5px 7px;font-size:11px;color:var(--muted);text-align:center}
+  .pollutants b{color:var(--text);font-size:12px}
+  .idx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+  .idx{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:8px 3px;text-align:center}
+  .idx .circ{width:26px;height:26px;border-radius:50%;background:var(--accent-l);color:var(--accent-d);font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;margin:0 auto 4px}
+  .idx .n{font-size:11px;color:var(--muted)}
+  .idx .lv{font-size:12px;font-weight:600;color:var(--accent-d);margin-top:1px}
+  .side-tip{font-size:12px;color:var(--muted);line-height:1.8}
+  .side-tip b{color:var(--text)}
+
+  .map-note{font-size:11px;color:var(--muted);margin-top:8px}
+  #map{width:100%;height:400px;border-radius:3px;background:var(--surface)}
+  footer{text-align:center;color:var(--muted);font-size:11px;margin-top:18px;line-height:1.9}
+  @media(max-width:900px){
+    .content-grid{grid-template-columns:1fr}
+    .side-col{order:-1}
+    .masthead{height:auto;padding:12px 0;flex-wrap:wrap}
+    .mast-meta{justify-content:flex-start}
+    .nav-tools{width:100%}
+    .nav-tools input{flex:1}
+    .metrics{grid-template-columns:repeat(2,1fr)}
   }
 </style>
 </head>
 <body data-theme="rain">
-
-<header>
-  <div class="head-inner">
+<header class="site-header">
+  <div class="wrap masthead">
     <div class="brand">
-      <h1>北京天气</h1>
-      <p>北京市 16 区精细化天气 · 每 24 小时自动更新</p>
+      <div class="brand-mark">
+        <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="10" fill="#fff"/><g stroke="#fff" stroke-width="3" stroke-linecap="round"><line x1="24" y1="4" x2="24" y2="10"/><line x1="24" y1="38" x2="24" y2="44"/><line x1="4" y1="24" x2="10" y2="24"/><line x1="38" y1="24" x2="44" y2="24"/><line x1="10" y1="10" x2="14" y2="14"/><line x1="34" y1="34" x2="38" y2="38"/><line x1="38" y1="10" x2="34" y2="14"/><line x1="14" y1="34" x2="10" y2="38"/></g></svg>
+      </div>
+      <div>
+        <h1>北京天气</h1>
+        <p>北京市气象信息服务平台</p>
+      </div>
     </div>
-    <div class="controls">
-      <select id="district" aria-label="选择区域"></select>
-      <input id="search" type="text" placeholder="搜索区名…" aria-label="搜索区域">
+    <div class="mast-meta">
+      <div class="date-line"><b id="todayDate">—</b><span class="sp">|</span>北京<a href="#">English</a></div>
       <div class="theme-switch" id="themeSwitch" role="group" aria-label="天气主题切换">
         <button type="button" data-t="auto" class="active" title="根据当前天气自动切换">跟随天气</button>
         <button type="button" data-t="sunny" title="晴天主题">晴</button>
@@ -145,66 +189,90 @@
         <button type="button" data-t="cloudy" title="阴天主题">阴</button>
         <button type="button" data-t="night" title="夜间主题">夜间</button>
       </div>
-      <button id="refresh" type="button">刷新</button>
     </div>
   </div>
+  <nav class="main-nav">
+    <div class="wrap nav-inner">
+      <div class="nav-links">
+        <a href="#top" class="on">首页</a>
+        <a href="#now">天气实况</a>
+        <a href="#forecast">天气预报</a>
+        <a href="#air">空气质量</a>
+        <a href="#life">生活指数</a>
+        <a href="#mapbox">天气地图</a>
+      </div>
+      <div class="nav-tools">
+        <select id="district" aria-label="选择区域"></select>
+        <input id="search" type="text" placeholder="搜索区名…" aria-label="搜索区域">
+        <button id="refresh" type="button">刷新</button>
+      </div>
+    </div>
+  </nav>
 </header>
 
-<div class="status-bar" id="statusBar">
-  <span><span class="dot"></span>数据加载中…</span>
-</div>
-<div class="alert-bar" id="alertBar"></div>
+<div class="wrap" id="top">
+  <div class="status-bar" id="statusBar"><span><span class="dot"></span>数据加载中…</span></div>
+  <div class="alert-bar" id="alertBar"></div>
 
-<div class="wrap">
-  <div class="grid now-grid">
-    <section class="card">
-      <h2>当前实况</h2>
-      <div class="now-main">
-        <div class="now-icon" id="nowIcon"></div>
-        <div>
-          <div class="now-temp"><span id="nowTemp">--</span><sup>°</sup></div>
-          <div class="now-cond" id="nowCond">--</div>
-          <div class="now-sub" id="nowSub">--</div>
+  <div class="content-grid">
+    <main class="main-col">
+      <section class="card" id="now">
+        <h2>当前实况 <span class="sub" id="nowDistrict"></span></h2>
+        <div class="now-main">
+          <div class="now-icon" id="nowIcon"></div>
+          <div class="now-info">
+            <div class="now-temp"><span id="nowTemp">--</span><sup>°</sup></div>
+            <div class="now-cond" id="nowCond">--</div>
+            <div class="now-sub" id="nowSub">--</div>
+          </div>
+          <div class="metrics" id="metrics"></div>
         </div>
-      </div>
-    </section>
-    <section class="card">
-      <h2>实况明细</h2>
-      <div class="metrics" id="metrics"></div>
-    </section>
-  </div>
+      </section>
 
-  <div class="grid chart-grid">
-    <section class="card">
-      <h2>24 小时温度与降水概率</h2>
-      <svg class="chart" id="hourChart" viewBox="0 0 720 210" preserveAspectRatio="xMidYMid meet"></svg>
-    </section>
-    <section class="card">
-      <h2>未来 7 天预报</h2>
-      <div id="dailyList"></div>
-    </section>
-  </div>
+      <section class="card" id="forecast">
+        <h2>24 小时温度与降水概率 <a class="more" href="#top">返回顶部</a></h2>
+        <svg class="chart" id="hourChart" viewBox="0 0 720 210" preserveAspectRatio="xMidYMid meet"></svg>
+      </section>
 
-  <div class="grid info-grid">
-    <section class="card">
-      <h2>空气质量</h2>
-      <div id="aqiBox"></div>
-    </section>
-    <section class="card">
-      <h2>生活指数</h2>
-      <div class="idx-grid" id="idxBox"></div>
-    </section>
-  </div>
+      <section class="card">
+        <h2>未来 7 天预报 <span class="sub">点击上方区域切换查看各区预报</span></h2>
+        <div id="dailyList"></div>
+      </section>
 
-  <section class="card map-card">
-    <h2>北京各区温度分布</h2>
-    <div id="map"></div>
-    <p class="map-note">底图：腾讯地图（GCJ-02 坐标系，合规数据源）｜温度由 GitHub Actions 定时抓取，点击左侧区域可高亮对应位置</p>
-  </section>
+      <section class="card" id="mapbox">
+        <h2>北京各区温度分布 <span class="sub">腾讯地图 · GCJ-02</span></h2>
+        <div id="map"></div>
+        <p class="map-note">底图：腾讯地图（合规数据源）｜温度由 GitHub Actions 定时抓取，点击上方区域切换可高亮对应位置</p>
+      </section>
+    </main>
+
+    <aside class="side-col">
+      <section class="card side-card" id="mytime">
+        <h2>我的天气</h2>
+        <div class="side-city" id="sideCity">北京市</div>
+        <div class="mini-wrap"><svg id="miniChart" viewBox="0 0 260 92" preserveAspectRatio="xMidYMid meet"></svg></div>
+        <div class="side-days" id="sideDays"></div>
+        <div class="side-aqi" id="air">
+          <div><div class="aqi-num" id="sideAqi">--</div><span class="aqi-badge" id="sideAqiBadge">—</span></div>
+          <div class="aqi-desc">空气质量指数（AQI）<br>主要污染物：PM2.5<br><span id="sideAqiTip">—</span></div>
+        </div>
+        <div class="pollutants"><span>PM2.5 <b id="pm25">-</b></span><span>PM10 <b id="pm10">-</b></span></div>
+        <div id="life">
+          <div class="idx-grid" id="idxBox"></div>
+        </div>
+      </section>
+      <section class="card side-tip">
+        <h2>服务说明</h2>
+        数据每 <b>24 小时</b> 由 GitHub Actions 自动抓取更新，覆盖北京市 16 个区。<br>
+        页面每 24 小时自动刷新，也可点击导航栏「刷新」立即获取最新数据。<br>
+        天气主题可手动切换，或选择「跟随天气」自动匹配当前天气。
+      </section>
+    </aside>
+  </div>
 
   <footer>
-    北京天气信息网站<br>
-    数据每 24 小时由 GitHub Actions 自动抓取更新 · 地图使用腾讯地图合规底图
+    北京天气信息网站 · 北京市 16 区精细化天气服务<br>
+    数据来源：Open-Meteo ｜ 地图：腾讯地图（合规底图）｜ 每 24 小时自动更新
   </footer>
 </div>
 
@@ -219,13 +287,13 @@
   var themeMode = "auto";
 
   var CHART_COLORS = {
-    rain:   {axis:"#e2e8f0",grid:"#f1f5f9",bar:"#bfdbfe",line:"#2563eb",point:"#1d4ed8",num:"#1d4ed8",time:"#64748b",tip:"#94a3b8"},
-    sunny:  {axis:"#fed7aa",grid:"#fef3e2",bar:"#fed7aa",line:"#ea580c",point:"#c2410c",num:"#c2410c",time:"#9a6b4a",tip:"#b45309"},
-    snow:   {axis:"#bae6fd",grid:"#f0f9ff",bar:"#bae6fd",line:"#0891b2",point:"#0e7490",num:"#0e7490",time:"#64748b",tip:"#64748b"},
-    cloudy: {axis:"#e2e8f0",grid:"#f8fafc",bar:"#cbd5e1",line:"#64748b",point:"#475569",num:"#475569",time:"#64748b",tip:"#94a3b8"},
-    night:  {axis:"#475569",grid:"#334155",bar:"#1e3a5f",line:"#818cf8",point:"#a5b4fc",num:"#c7d2fe",time:"#94a3b8",tip:"#64748b"}
+    rain:   {axis:"#e2e8f0",grid:"#f1f5f9",bar:"#bfdbfe",line:"#1668b8",point:"#0d4f92",num:"#0d4f92",time:"#6b7c93",tip:"#94a3b8"},
+    sunny:  {axis:"#fed7aa",grid:"#fef3e2",bar:"#fed7aa",line:"#ea580c",point:"#9a3412",num:"#9a3412",time:"#9a6b4a",tip:"#b45309"},
+    snow:   {axis:"#bae6fd",grid:"#f0f9ff",bar:"#bae6fd",line:"#0891b2",point:"#075985",num:"#075985",time:"#6b7c93",tip:"#64748b"},
+    cloudy: {axis:"#e2e8f0",grid:"#f8fafc",bar:"#cbd5e1",line:"#64748b",point:"#334155",num:"#334155",time:"#6b7c93",tip:"#94a3b8"},
+    night:  {axis:"#475569",grid:"#334155",bar:"#1e3a5f",line:"#818cf8",point:"#a5b4fc",num:"#c7d2fe",time:"#94a3b8",tip:"#94a3b8"}
   };
-  var MARKER_COLORS = {rain:"#2563eb",sunny:"#ea580c",snow:"#0891b2",cloudy:"#64748b",night:"#818cf8"};
+  var MARKER_COLORS = {rain:"#1668b8",sunny:"#ea580c",snow:"#0891b2",cloudy:"#64748b",night:"#818cf8"};
 
   function effectiveTheme(){
     if(themeMode!=="auto") return themeMode;
@@ -294,12 +362,12 @@
     var comfort = t>=5&&t<=24?"舒适":(t<5?"偏冷":"偏热");
     var airLv=aqiLevel(aqi).txt;
     return [
-      {n:"穿衣",lv:dress,t:t>=8?"气温适中":"注意保暖，及时添衣"},
-      {n:"洗车",lv:wash,t:hasPrecip?"未来有降水":"未来无降水，适宜洗车"},
-      {n:"运动",lv:sport,t:aqi>100?"空气污染较重，减少户外":"天气条件尚可"},
-      {n:"紫外线",lv:uv,t:now.key==="sunny"?"晴天空中紫外线较强":"紫外线较弱"},
-      {n:"舒适度",lv:comfort,t:t<5?"体感偏冷，注意保暖":"体感尚可"},
-      {n:"空气质量",lv:airLv,t:aqi>100?"敏感人群减少外出":"空气不错，适宜开窗"}
+      {n:"穿衣",c:"衣",lv:dress,t:t>=8?"气温适中":"注意保暖，及时添衣"},
+      {n:"洗车",c:"车",lv:wash,t:hasPrecip?"未来有降水":"未来无降水，适宜洗车"},
+      {n:"运动",c:"动",lv:sport,t:aqi>100?"空气污染较重，减少户外":"天气条件尚可"},
+      {n:"紫外线",c:"晒",lv:uv,t:now.key==="sunny"?"晴天空中紫外线较强":"紫外线较弱"},
+      {n:"舒适度",c:"适",lv:comfort,t:t<5?"体感偏冷，注意保暖":"体感尚可"},
+      {n:"空气质量",c:"气",lv:airLv,t:aqi>100?"敏感人群减少外出":"空气不错，适宜开窗"}
     ];
   }
 
@@ -328,7 +396,7 @@
     });
     var dpath=pts.map(function(p,i){return (i===0?"M":"L")+xAt(i).toFixed(1)+","+yAt(p.temp).toFixed(1);}).join(" ");
     s+='<path d="'+dpath+'" fill="none" stroke="'+C.line+'" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>';
-    var dotFill=(th==="night")?"#1e293b":"#ffffff";
+    var dotFill=(effectiveTheme()==="night")?"#1e293b":"#ffffff";
     pts.forEach(function(p,i){
       var px=xAt(i),py=yAt(p.temp);
       s+='<circle cx="'+px+'" cy="'+py+'" r="4" fill="'+dotFill+'" stroke="'+C.line+'" stroke-width="2"/>';
@@ -340,32 +408,70 @@
   }
 
   function renderDaily(daily){
-    if(!daily||!daily.length){el("dailyList").innerHTML='<p style="color:#94a3b8;font-size:13px">暂无预报数据</p>';return;}
-    el("dailyList").innerHTML=daily.map(function(d){
+    if(!daily||!daily.length){el("dailyList").innerHTML='<p style="color:#94a3b8;font-size:12px">暂无预报数据</p>';return;}
+    el("dailyList").innerHTML=daily.map(function(d,i){
       return '<div class="daily-row">'+
-        '<div class="d">'+d.date+'</div>'+
-        '<div class="ic">'+svgIcon(d.key,30)+'</div>'+
+        '<div class="d">'+(i===0?"今天":d.date)+'</div>'+
+        '<div class="ic">'+svgIcon(d.key,28)+'</div>'+
         '<div class="st">'+d.cond+'</div>'+
         '<div class="trange"><span class="tmin">'+d.lo+'°</span><span class="tbar"></span><span class="tmax">'+d.hi+'°</span></div>'+
         '</div>';
     }).join("");
   }
 
+  function renderMini(daily){
+    var pts=daily||[];
+    if(!pts.length){el("miniChart").innerHTML='<text x="130" y="46" text-anchor="middle" font-size="11" fill="#94a3b8">暂无预报</text>';return;}
+    var th=effectiveTheme(), C=CHART_COLORS[th]||CHART_COLORS.rain;
+    var W=260,H=92,padL=8,padR=8,padT=12,padB=18;
+    var all=[];pts.forEach(function(d){all.push(d.hi);all.push(d.lo);});
+    var mn=Math.min.apply(null,all)-1,mx=Math.max.apply(null,all)+1;
+    var innerW=W-padL-padR, innerH=H-padT-padB;
+    var xAt=function(i){return padL+i*(innerW/(pts.length-1));};
+    var yAt=function(v){return padT+innerH-((v-mn)/(mx-mn))*innerH;};
+    var s='';
+    for(var g2=0;g2<3;g2++){
+      var gy2=padT+g2*(innerH/2);
+      s+='<line x1="'+padL+'" y1="'+gy2+'" x2="'+(W-padR)+'" y2="'+gy2+'" stroke="'+C.grid+'" stroke-width="1"/>';
+    }
+    var hiPath=pts.map(function(d,i){return (i===0?"M":"L")+xAt(i).toFixed(1)+","+yAt(d.hi).toFixed(1);}).join(" ");
+    var loPath=pts.map(function(d,i){return (i===0?"M":"L")+xAt(i).toFixed(1)+","+yAt(d.lo).toFixed(1);}).join(" ");
+    s+='<path d="'+hiPath+'" fill="none" stroke="#ef4444" stroke-width="1.8" stroke-linejoin="round"/>';
+    s+='<path d="'+loPath+'" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linejoin="round"/>';
+    pts.forEach(function(d,i){
+      var x=xAt(i);
+      s+='<circle cx="'+x+'" cy="'+yAt(d.hi)+'" r="2.6" fill="#ef4444"/>';
+      s+='<circle cx="'+x+'" cy="'+yAt(d.lo)+'" r="2.6" fill="#3b82f6"/>';
+      s+='<text x="'+x+'" y="'+(H-4)+'" text-anchor="middle" font-size="9" fill="'+C.time+'">'+(i===0?"今":d.date)+'</text>';
+    });
+    el("miniChart").innerHTML=s;
+  }
+
+  function renderSideDays(daily){
+    var pts=(daily||[]).slice(0,5);
+    if(!pts.length){el("sideDays").innerHTML="";return;}
+    el("sideDays").innerHTML=pts.map(function(d){
+      return '<div class="sd">'+svgIcon(d.key,24)+'<b>'+d.hi+'°/'+d.lo+'°</b><span>'+d.date+'</span></div>';
+    }).join("");
+  }
+
   function renderAqi(air){
     var aqi=air?air.aqi:0, lv=aqiLevel(aqi);
-    el("aqiBox").innerHTML=
-      '<div style="display:flex;align-items:flex-end;gap:16px">'+
-        '<div><div class="aqi-num">'+aqi+'</div><span class="aqi-badge" style="background:'+lv.color+'">'+lv.txt+'</span></div>'+
-        '<div class="aqi-desc">空气质量指数（AQI）<br>主要污染物：PM2.5<br>建议：'+(aqi>100?"敏感人群减少户外活动":"适宜户外活动")+'</div>'+
-      '</div>'+
-      '<div class="pollutants"><span>PM2.5 <b>'+(air?air.pm25:"-")+'</b></span><span>PM10 <b>'+(air?air.pm10:"-")+'</b></span></div>';
+    el("sideAqi").textContent=aqi;
+    var badge=el("sideAqiBadge");
+    badge.textContent=lv.txt;badge.style.background=lv.color;
+    el("sideAqiTip").textContent=aqi>100?"敏感人群减少户外活动":"适宜户外活动";
+    el("pm25").textContent=air?air.pm25:"-";
+    el("pm10").textContent=air?air.pm10:"-";
   }
 
   function renderNow(d){
     var n=d.now;
-    el("nowIcon").innerHTML=svgIcon(n.key,88);
+    el("nowDistrict").textContent=d.name;
+    el("sideCity").textContent=d.name;
+    el("nowIcon").innerHTML=svgIcon(n.key,84);
     el("nowTemp").textContent=n.temp;
-    el("nowCond").textContent=d.name+" · "+n.condition;
+    el("nowCond").textContent=n.condition;
     el("nowSub").textContent="体感 "+n.feels+"° ｜ 更新于 "+(WEATHER.updated_at||"-");
     var m=[
       {k:"体感温度",v:n.feels+"°"},
@@ -380,7 +486,7 @@
 
   var map=null, markerLayer=null;
   function tempIcon(temp){
-    var th=effectiveTheme(), c=MARKER_COLORS[th]||"#2563eb";
+    var th=effectiveTheme(), c=MARKER_COLORS[th]||"#1668b8";
     var fill=th==="night"?c:"#ffffff";
     var txt=th==="night"?"#ffffff":c;
     var svg='<svg xmlns="http://www.w3.org/2000/svg" width="58" height="30" viewBox="0 0 58 30">'+
@@ -398,7 +504,7 @@
     return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
   }
   function initMap(){
-    if(typeof TMap==="undefined"){el("map").innerHTML='<div style="padding:40px;text-align:center;color:#64748b">地图组件未能加载（可能因网络环境限制），其余功能不受影响。</div>';return;}
+    if(typeof TMap==="undefined"){el("map").innerHTML='<div style="padding:36px;text-align:center;color:#64748b">地图组件未能加载（可能因网络环境限制），其余功能不受影响。</div>';return;}
     map=new TMap.Map("map",{zoom:9,center:new TMap.LatLng(40.05,116.45)});
     renderMarkers();
   }
@@ -422,9 +528,11 @@
     renderNow(d);
     renderChart(d.hourly);
     renderDaily(d.daily);
+    renderMini(d.daily);
+    renderSideDays(d.daily);
     renderAqi(d.air);
     el("idxBox").innerHTML=calcIndices(d).map(function(i){
-      return '<div class="idx"><div class="n">'+i.n+'</div><div class="lv">'+i.lv+'</div><div class="t">'+i.t+'</div></div>';
+      return '<div class="idx" title="'+i.t+'"><div class="circ">'+i.c+'</div><div class="n">'+i.n+'</div><div class="lv">'+i.lv+'</div></div>';
     }).join("");
     renderMarkers();
     var aqi=d.air?d.air.aqi:0;
@@ -454,7 +562,7 @@
   }
 
   function loadData(){
-    setStatus("<span>数据加载中…</span>",false);
+    setStatus("<span><span class='dot'></span>数据加载中…</span>",false);
     var usedFallback=false;
     fetchJson(DATA_URL)
       .catch(function(){usedFallback=true;return fetchJson(FALLBACK_URL);})
@@ -469,8 +577,14 @@
         setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 区 ｜ 自动刷新间隔 24 小时 '+stale+'</span>',age>25);
       })
       .catch(function(e){
-        setStatus('<span class="err">数据加载失败：'+e.message+'。请通过本地服务器或线上站点访问（直接双击文件打开时浏览器会阻止读取本地 JSON）。</span>',true);
+        setStatus('<span>数据加载失败：'+e.message+'。请通过本地服务器或线上站点访问（直接双击文件打开时浏览器会阻止读取本地 JSON）。</span>',true);
       });
+  }
+
+  function setDate(){
+    var d=new Date();
+    var w="日一二三四五六"[d.getDay()];
+    el("todayDate").textContent=d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日 星期"+w;
   }
 
   var sel=el("district");
@@ -496,6 +610,7 @@
     if(saved&&["auto","sunny","rain","snow","cloudy","night"].indexOf(saved)>=0) themeMode=saved;
   }catch(e){}
 
+  setDate();
   applyTheme();
   loadData();
   initMap();
