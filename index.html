@@ -282,7 +282,8 @@
 
   var WEATHER = null;
   var currentIndex = 0;
-  var DATA_URL = "https://cdn.jsdelivr.net/gh/shima686/weather-website@main/data/weather.json";
+  var DATA_URL = "https://raw.githubusercontent.com/shima686/weather-website/main/data/weather.json";
+  var CDN_URL = "https://cdn.jsdelivr.net/gh/shima686/weather-website@main/data/weather.json";
   var FALLBACK_URL = "data/weather.json";
   var themeMode = "auto";
 
@@ -563,9 +564,10 @@
 
   function loadData(){
     setStatus("<span><span class='dot'></span>数据加载中…</span>",false);
-    var usedFallback=false;
+    var sourceLabel="";
     fetchJson(DATA_URL)
-      .catch(function(){usedFallback=true;return fetchJson(FALLBACK_URL);})
+      .catch(function(){sourceLabel="（CDN 加速）";return fetchJson(CDN_URL);})
+      .catch(function(){sourceLabel="（已回退本地数据）";return fetchJson(FALLBACK_URL);})
       .then(function(j){
         if(!j.districts||!j.districts.length)throw new Error("数据为空");
         WEATHER=j;
@@ -573,7 +575,7 @@
         applyTheme();
         var age=Math.round((Date.now()-new Date(j.updated_at.replace(" ","T")+"+08:00").getTime())/60000);
         var stale=age>25*60?"（数据已超过 25 小时，可能抓取任务未运行）":"";
-        var src="数据来源："+(j.source||"-")+(usedFallback?"（CDN 不可用，已回退本地数据）":"（经 CDN 加速）");
+        var src="数据来源："+(j.source||"-")+(sourceLabel||"（实时源）");
         setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 城 ｜ 自动刷新间隔 24 小时 '+stale+'</span>',age>25*60);
       })
       .catch(function(e){
