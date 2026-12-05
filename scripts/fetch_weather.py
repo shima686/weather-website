@@ -17,6 +17,7 @@
 
 import json
 import os
+import re
 import sys
 import time
 import urllib.parse
@@ -270,6 +271,45 @@ def fetch_qweather():
     return "QWeather", results
 
 
+def fetch_news(limit=12):
+    """从中国天气网新闻页抓取天气新闻（公开信息，仅引用标题与链接，不转载正文）。
+
+    抓取失败时返回空列表，不影响天气数据主流程。
+    """
+    url = "http://news.weather.com.cn/"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; CN-Weather-Bot/1.0)"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            html = resp.read().decode("utf-8", "ignore")
+    except Exception as exc:  # noqa: BLE001
+        print("[WARN] 新闻抓取失败：%s" % exc, file=sys.stderr)
+        return []
+
+    # 匹配新闻详情页链接 + 锚文本标题（过滤过短、纯图片、导航类链接）
+    pattern = re.compile(
+        r'<a[^>]+href="(https?://news\.weather\.com\.cn/\d{4}/\d{2}/\d+\.shtml)"[^>]*>(.*?)</a>',
+        re.I | re.S,
+    )
+    items = []
+    seen = set()
+    for href, inner in pattern.findall(html):
+        title = re.sub(r"<[^>]*>", "", inner)  # 去掉 <img> 等标签
+        title = re.sub(r"&nbsp;|\s+", " ", title).strip()
+        title = re.sub(r"^(推荐|独家|视频|图集)\s*", "", title).strip()  # 去掉栏目标签
+        if href in seen or len(title) < 8 or len(title) > 80:
+            continue
+        seen.add(href)
+        # 从 URL 提取日期，如 /2026/12/4883950.shtml -> 2026-12
+        m = re.search(r"/(\d{4})/(\d{2})/", href)
+        date = "%s-%s" % (m.group(1), m.group(2)) if m else ""
+        items.append({"title": title, "url": href, "date": date, "source": "中国天气网"})
+        if len(items) >= limit:
+            break
+
+    print("[OK] 新闻抓取 %d 条" % len(items))
+    return items
+
+
 def main():
     provider = os.environ.get("PROVIDER", "open-meteo").lower()
     if provider == "qweather":
@@ -285,6 +325,7 @@ def main():
         "source": source,
         "timezone": "Asia/Shanghai",
         "districts": districts,
+        "news": fetch_news(),
     }
 
     out_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "weather.json")

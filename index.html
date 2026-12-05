@@ -125,6 +125,15 @@
   .daily-row .d{color:var(--muted)}
   .daily-row .ic{width:28px;height:28px}
   .trange{display:flex;align-items:center;gap:6px;font-size:12px}
+
+  /* 天气新闻板块 */
+  .news-list{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+  .news-item{display:flex;align-items:baseline;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:12px;min-width:0}
+  .news-item .bullet{width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none;transform:translateY(-2px)}
+  .news-item a{color:var(--text);text-decoration:none;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .news-item a:hover{color:var(--accent);text-decoration:underline}
+  .news-item .date{color:var(--muted);font-size:11px;flex:none}
+  .news-foot{font-size:11px;color:var(--muted);margin-top:10px;text-align:right}
   .tbar{flex:1;height:4px;border-radius:3px;background:var(--tbar)}
   .tmin{color:#3b82f6}.tmax{color:#ef4444;font-weight:600}
 
@@ -199,6 +208,7 @@
         <a href="#forecast">天气预报</a>
         <a href="#air">空气质量</a>
         <a href="#life">生活指数</a>
+        <a href="#news">天气新闻</a>
         <a href="#mapbox">天气地图</a>
       </div>
       <div class="nav-tools">
@@ -237,6 +247,12 @@
       <section class="card">
         <h2>未来 7 天预报 <span class="sub">切换上方城市查看各地预报</span></h2>
         <div id="dailyList"></div>
+      </section>
+
+      <section class="card" id="news">
+        <h2>天气新闻 <span class="sub">来源：中国天气网 · 点击标题查看原文</span></h2>
+        <div class="news-list" id="newsList"></div>
+        <div class="news-foot" id="newsFoot"></div>
       </section>
 
       <section class="card" id="mapbox">
@@ -456,6 +472,27 @@
     }).join("");
   }
 
+  function renderNews(news){
+    var list=news||[];
+    if(!list.length){
+      el("newsList").innerHTML='<p style="color:#94a3b8;font-size:12px;grid-column:1/-1">暂无新闻数据，下次抓取后自动更新</p>';
+      el("newsFoot").textContent="";
+      return;
+    }
+    // 按日期降序排列，最新在前
+    var sorted=list.slice().sort(function(a,b){return (b.date||"").localeCompare(a.date||"");});
+    el("newsList").innerHTML=sorted.map(function(n){
+      var safeTitle=String(n.title||"").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+      var safeUrl=String(n.url||"#").replace(/"/g,"&quot;");
+      return '<div class="news-item">'+
+        '<span class="bullet"></span>'+
+        '<a href="'+safeUrl+'" target="_blank" rel="noopener noreferrer" title="'+safeTitle+'">'+safeTitle+'</a>'+
+        '<span class="date">'+(n.date||"")+'</span>'+
+        '</div>';
+    }).join("");
+    el("newsFoot").textContent="共 "+sorted.length+" 条 · 新闻由 GitHub Actions 每 24 小时随天气数据一同更新";
+  }
+
   function renderAqi(air){
     var aqi=air?air.aqi:0, lv=aqiLevel(aqi);
     el("sideAqi").textContent=aqi;
@@ -573,6 +610,7 @@
         WEATHER=j;
         populateSelect();
         applyTheme();
+        renderNews(j.news);
         var age=Math.round((Date.now()-new Date(j.updated_at.replace(" ","T")+"+08:00").getTime())/60000);
         var stale=age>25*60?"（数据已超过 25 小时，可能抓取任务未运行）":"";
         var src="数据来源："+(j.source||"-")+(sourceLabel||"（实时源）");
