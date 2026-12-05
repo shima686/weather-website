@@ -132,7 +132,7 @@
   <div class="head-inner">
     <div class="brand">
       <h1>北京天气</h1>
-      <p>北京市 16 区精细化天气 · 每 15 分钟自动更新</p>
+      <p>北京市 16 区精细化天气 · 每 24 小时自动更新</p>
     </div>
     <div class="controls">
       <select id="district" aria-label="选择区域"></select>
@@ -204,7 +204,7 @@
 
   <footer>
     北京天气信息网站<br>
-    数据每 15 分钟由 GitHub Actions 自动抓取更新 · 地图使用腾讯地图合规底图
+    数据每 24 小时由 GitHub Actions 自动抓取更新 · 地图使用腾讯地图合规底图
   </footer>
 </div>
 
@@ -464,9 +464,9 @@
         populateSelect();
         applyTheme();
         var age=Math.round((Date.now()-new Date(j.updated_at.replace(" ","T")+"+08:00").getTime())/60000);
-        var stale=age>30?"（数据已超过 30 分钟，可能抓取任务未运行）":"";
+        var stale=age>25?"（数据已超过 25 小时，可能抓取任务未运行）":"";
         var src="数据来源："+(j.source||"-")+(usedFallback?"（CDN 不可用，已回退本地数据）":"（经 CDN 加速）");
-        setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 区 ｜ 自动刷新间隔 15 分钟 '+stale+'</span>',age>30);
+        setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 区 ｜ 自动刷新间隔 24 小时 '+stale+'</span>',age>25);
       })
       .catch(function(e){
         setStatus('<span class="err">数据加载失败：'+e.message+'。请通过本地服务器或线上站点访问（直接双击文件打开时浏览器会阻止读取本地 JSON）。</span>',true);
@@ -499,7 +499,7 @@
   applyTheme();
   loadData();
   initMap();
-  setInterval(loadData,15*60*1000);
+  setInterval(loadData,24*60*60*1000);
 })();
 </script>
 </body>
