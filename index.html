@@ -601,19 +601,27 @@
 
   function loadData(){
     setStatus("<span><span class='dot'></span>数据加载中…</span>",false);
-    var sourceLabel="";
-    fetchJson(DATA_URL)
-      .catch(function(){sourceLabel="（CDN 加速）";return fetchJson(CDN_URL);})
-      .catch(function(){sourceLabel="（已回退本地数据）";return fetchJson(FALLBACK_URL);})
-      .then(function(j){
-        if(!j.districts||!j.districts.length)throw new Error("数据为空");
+    // 数据有效性：城市数需 30+，避免读到 CDN 旧缓存（16 区旧数据）
+    function valid(j){return j && j.districts && j.districts.length>=30;}
+    // 三级数据源依次尝试：raw 实时 → jsDelivr CDN → 本地文件
+    function trySource(url, label){
+      return fetchJson(url).then(function(j){
+        if(!valid(j))throw new Error("数据过旧");
+        return {data:j, label:label};
+      });
+    }
+    trySource(DATA_URL,"（实时源）")
+      .catch(function(){return trySource(CDN_URL,"（CDN 加速）");})
+      .catch(function(){return trySource(FALLBACK_URL,"（已回退本地数据）");})
+      .then(function(res){
+        var j=res.data;
         WEATHER=j;
         populateSelect();
         applyTheme();
         renderNews(j.news);
         var age=Math.round((Date.now()-new Date(j.updated_at.replace(" ","T")+"+08:00").getTime())/60000);
         var stale=age>25*60?"（数据已超过 25 小时，可能抓取任务未运行）":"";
-        var src="数据来源："+(j.source||"-")+(sourceLabel||"（实时源）");
+        var src="数据来源："+(j.source||"-")+res.label;
         setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 城 ｜ 自动刷新间隔 24 小时 '+stale+'</span>',age>25*60);
       })
       .catch(function(e){
