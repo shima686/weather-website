@@ -572,9 +572,9 @@
         populateSelect();
         applyTheme();
         var age=Math.round((Date.now()-new Date(j.updated_at.replace(" ","T")+"+08:00").getTime())/60000);
-        var stale=age>25?"（数据已超过 25 小时，可能抓取任务未运行）":"";
+        var stale=age>25*60?"（数据已超过 25 小时，可能抓取任务未运行）":"";
         var src="数据来源："+(j.source||"-")+(usedFallback?"（CDN 不可用，已回退本地数据）":"（经 CDN 加速）");
-        setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 区 ｜ 自动刷新间隔 24 小时 '+stale+'</span>',age>25);
+        setStatus('<span><span class="dot"></span>'+src+' ｜ 更新时间：'+(j.updated_at||"-")+' ｜ 共 '+j.districts.length+' 区 ｜ 自动刷新间隔 24 小时 '+stale+'</span>',age>25*60);
       })
       .catch(function(e){
         setStatus('<span>数据加载失败：'+e.message+'。请通过本地服务器或线上站点访问（直接双击文件打开时浏览器会阻止读取本地 JSON）。</span>',true);
