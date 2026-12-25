@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 08:38:37",
+  "updated_at": "2026-12-25 08:38:10",
   "source": "Open-Meteo",
   "timezone": "Asia/Shanghai",
   "districts": [
@@ -8,69 +8,62 @@
       "lat": 39.9042,
       "lng": 116.4074,
       "now": {
-        "temp": -4,
-        "feels": -8,
-        "humidity": 43,
-        "wind": 2,
-        "dir": "东北风",
-        "pressure": 1029,
+        "temp": -7,
+        "feels": -13,
+        "humidity": 28,
+        "wind": 5,
+        "dir": "北风",
+        "pressure": 1034,
         "vis": 19,
-        "condition": "阴",
-        "key": "overcast",
+        "condition": "晴",
+        "key": "sunny",
         "precipitation": 0.0
       },
       "hourly": [
         {
           "time": "08:00",
-          "temp": -4,
+          "temp": -6,
           "pop": 0
         },
         {
           "time": "11:00",
-          "temp": -2,
+          "temp": -6,
           "pop": 0
         },
         {
           "time": "14:00",
-          "temp": 0,
+          "temp": -5,
           "pop": 0
         },
         {
           "time": "17:00",
-          "temp": -1,
+          "temp": -7,
           "pop": 0
         },
         {
           "time": "20:00",
-          "temp": -2,
+          "temp": -8,
           "pop": 0
         },
         {
           "time": "23:00",
-          "temp": -4,
+          "temp": -9,
           "pop": 0
         },
         {
           "time": "02:00",
-          "temp": -1,
+          "temp": -9,
           "pop": 0
         },
         {
           "time": "05:00",
-          "temp": -4,
+          "temp": -9,
           "pop": 0
         }
       ],
       "daily": [
         {
           "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 0,
-          "lo": -4
-        },
-        {
-          "date": "周五",
           "key": "overcast",
           "cond": "阴",
           "hi": -1,
@@ -81,121 +74,6 @@
           "key": "sunny",
           "cond": "晴",
           "hi": -2,
-          "lo": -12
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 0,
-          "lo": -11
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 1,
-          "lo": -7
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 3,
-          "lo": -8
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 3,
-          "lo": -5
-        }
-      ],
-      "air": {
-        "aqi": 232,
-        "pm25": 239,
-        "pm10": 245
-      }
-    },
-    {
-      "name": "天津",
-      "lat": 39.3434,
-      "lng": 117.3616,
-      "now": {
-        "temp": -3,
-        "feels": -8,
-        "humidity": 57,
-        "wind": 4,
-        "dir": "东风",
-        "pressure": 1034,
-        "vis": 14,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -3,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 0,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": -1,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": -4,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -2,
-          "pop": 2
-        },
-        {
-          "time": "05:00",
-          "temp": -4,
-          "pop": 10
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 4,
-          "lo": -5
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -2,
-          "lo": -10
-        },
-        {
-          "date": "周六",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -3,
           "lo": -11
         },
         {
@@ -203,34 +81,156 @@
           "key": "partly",
           "cond": "晴间多云",
           "hi": 1,
-          "lo": -9
+          "lo": -10
         },
         {
           "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 2,
-          "lo": -8
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 1,
+          "lo": -6
         },
         {
           "date": "周二",
           "key": "overcast",
           "cond": "阴",
-          "hi": 4,
+          "hi": 2,
           "lo": -8
         },
         {
           "date": "周三",
           "key": "overcast",
           "cond": "阴",
-          "hi": 5,
+          "hi": 2,
+          "lo": -7
+        },
+        {
+          "date": "周四",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 3,
           "lo": -6
         }
       ],
       "air": {
-        "aqi": 192,
-        "pm25": 99,
-        "pm10": 119
+        "aqi": 257,
+        "pm25": 23,
+        "pm10": 30
+      }
+    },
+    {
+      "name": "天津",
+      "lat": 39.3434,
+      "lng": 117.3616,
+      "now": {
+        "temp": -6,
+        "feels": -14,
+        "humidity": 32,
+        "wind": 9,
+        "dir": "北风",
+        "pressure": 1038,
+        "vis": 16,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -5,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -6,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -5,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -6,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -8,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -10,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -10,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -10,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -1,
+          "lo": -10
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -3,
+          "lo": -10
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 2,
+          "lo": -8
+        },
+        {
+          "date": "周一",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 3,
+          "lo": -6
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 4,
+          "lo": -7
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 4,
+          "lo": -5
+        },
+        {
+          "date": "周四",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 4,
+          "lo": -6
+        }
+      ],
+      "air": {
+        "aqi": 210,
+        "pm25": 38,
+        "pm10": 121
       }
     },
     {
@@ -238,57 +238,57 @@
       "lat": 31.2304,
       "lng": 121.4737,
       "now": {
-        "temp": 7,
-        "feels": 5,
-        "humidity": 93,
-        "wind": 2,
-        "dir": "西风",
-        "pressure": 1026,
-        "vis": 12,
-        "condition": "阴",
-        "key": "overcast",
+        "temp": 6,
+        "feels": 2,
+        "humidity": 79,
+        "wind": 4,
+        "dir": "西北风",
+        "pressure": 1028,
+        "vis": 17,
+        "condition": "晴",
+        "key": "sunny",
         "precipitation": 0.0
       },
       "hourly": [
         {
           "time": "08:00",
-          "temp": 7,
-          "pop": 0
+          "temp": 6,
+          "pop": 6
         },
         {
           "time": "11:00",
           "temp": 8,
-          "pop": 92
+          "pop": 0
         },
         {
           "time": "14:00",
-          "temp": 9,
-          "pop": 100
+          "temp": 8,
+          "pop": 0
         },
         {
           "time": "17:00",
-          "temp": 9,
-          "pop": 96
+          "temp": 6,
+          "pop": 0
         },
         {
           "time": "20:00",
-          "temp": 8,
-          "pop": 94
+          "temp": 4,
+          "pop": 0
         },
         {
           "time": "23:00",
-          "temp": 8,
-          "pop": 92
+          "temp": 2,
+          "pop": 0
         },
         {
           "time": "02:00",
-          "temp": 7,
-          "pop": 65
+          "temp": 1,
+          "pop": 0
         },
         {
           "time": "05:00",
-          "temp": 7,
-          "pop": 14
+          "temp": -1,
+          "pop": 0
         }
       ],
       "daily": [
@@ -296,13 +296,6 @@
           "date": "今天",
           "key": "rain",
           "cond": "较强毛毛雨",
-          "hi": 9,
-          "lo": 6
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
           "hi": 8,
           "lo": 2
         },
@@ -322,30 +315,37 @@
         },
         {
           "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 9,
-          "lo": -2
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 10,
+          "lo": -1
         },
         {
           "date": "周二",
           "key": "overcast",
           "cond": "阴",
           "hi": 11,
-          "lo": 0
+          "lo": 1
         },
         {
           "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
+          "key": "rain",
+          "cond": "毛毛雨",
           "hi": 12,
-          "lo": 4
+          "lo": 5
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 13,
+          "lo": 6
         }
       ],
       "air": {
-        "aqi": 193,
-        "pm25": 121,
-        "pm10": 126
+        "aqi": 155,
+        "pm25": 44,
+        "pm10": 47
       }
     },
     {
@@ -355,11 +355,11 @@
       "now": {
         "temp": 8,
         "feels": 6,
-        "humidity": 81,
-        "wind": 1,
-        "dir": "西北风",
-        "pressure": 998,
-        "vis": 10,
+        "humidity": 88,
+        "wind": 2,
+        "dir": "西南风",
+        "pressure": 1004,
+        "vis": 8,
         "condition": "阴",
         "key": "overcast",
         "precipitation": 0.0
@@ -368,7 +368,7 @@
         {
           "time": "08:00",
           "temp": 8,
-          "pop": 2
+          "pop": 0
         },
         {
           "time": "11:00",
@@ -382,17 +382,17 @@
         },
         {
           "time": "17:00",
-          "temp": 11,
+          "temp": 10,
           "pop": 0
         },
         {
           "time": "20:00",
-          "temp": 9,
+          "temp": 10,
           "pop": 0
         },
         {
           "time": "23:00",
-          "temp": 9,
+          "temp": 8,
           "pop": 0
         },
         {
@@ -402,8 +402,8 @@
         },
         {
           "time": "05:00",
-          "temp": 8,
-          "pop": 0
+          "temp": 7,
+          "pop": 2
         }
       ],
       "daily": [
@@ -411,21 +411,14 @@
           "date": "今天",
           "key": "overcast",
           "cond": "阴",
-          "hi": 11,
-          "lo": 7
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 11,
+          "hi": 10,
           "lo": 8
         },
         {
           "date": "周六",
           "key": "overcast",
           "cond": "阴",
-          "hi": 10,
+          "hi": 11,
           "lo": 6
         },
         {
@@ -433,7 +426,7 @@
           "key": "overcast",
           "cond": "雾",
           "hi": 13,
-          "lo": 4
+          "lo": 5
         },
         {
           "date": "周一",
@@ -452,15 +445,22 @@
         {
           "date": "周三",
           "key": "overcast",
-          "cond": "雾",
-          "hi": 11,
+          "cond": "阴",
+          "hi": 12,
+          "lo": 6
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
           "lo": 6
         }
       ],
       "air": {
-        "aqi": 235,
-        "pm25": 200,
-        "pm10": 208
+        "aqi": 237,
+        "pm25": 152,
+        "pm10": 156
       }
     },
     {
@@ -468,161 +468,46 @@
       "lat": 38.0428,
       "lng": 114.5149,
       "now": {
-        "temp": -2,
-        "feels": -6,
-        "humidity": 65,
-        "wind": 1,
-        "dir": "北风",
-        "pressure": 1024,
-        "vis": 13,
-        "condition": "晴间多云",
-        "key": "partly",
+        "temp": -4,
+        "feels": -8,
+        "humidity": 28,
+        "wind": 2,
+        "dir": "西北风",
+        "pressure": 1031,
+        "vis": 16,
+        "condition": "晴",
+        "key": "sunny",
         "precipitation": 0.0
       },
       "hourly": [
         {
           "time": "08:00",
+          "temp": -4,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -1,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
           "temp": -3,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
           "time": "20:00",
-          "temp": 0,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 1,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -2,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 4,
-          "lo": -3
-        },
-        {
-          "date": "周五",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 2,
-          "lo": -5
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 1,
-          "lo": -8
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 7,
-          "lo": -4
-        },
-        {
-          "date": "周一",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 3,
-          "lo": -6
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 5,
-          "lo": -7
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 5,
-          "lo": -5
-        }
-      ],
-      "air": {
-        "aqi": 255,
-        "pm25": 296,
-        "pm10": 304
-      }
-    },
-    {
-      "name": "太原",
-      "lat": 37.8706,
-      "lng": 112.5489,
-      "now": {
-        "temp": -3,
-        "feels": -7,
-        "humidity": 35,
-        "wind": 1,
-        "dir": "南风",
-        "pressure": 936,
-        "vis": 19,
-        "condition": "多云",
-        "key": "partly",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
           "temp": -4,
           "pop": 0
         },
         {
-          "time": "11:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 1,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": -2,
-          "pop": 0
-        },
-        {
           "time": "23:00",
-          "temp": -4,
+          "temp": -5,
           "pop": 0
         },
         {
@@ -632,29 +517,137 @@
         },
         {
           "time": "05:00",
-          "temp": -9,
+          "temp": -6,
           "pop": 0
         }
       ],
       "daily": [
         {
           "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 5,
-          "lo": -4
-        },
-        {
-          "date": "周五",
           "key": "sunny",
           "cond": "晴",
-          "hi": -4,
-          "lo": -10
+          "hi": 1,
+          "lo": -5
         },
         {
           "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 0,
+          "lo": -7
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 7,
+          "lo": -3
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 4,
+          "lo": -5
+        },
+        {
+          "date": "周二",
           "key": "partly",
           "cond": "晴间多云",
+          "hi": 4,
+          "lo": -6
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 3,
+          "lo": -5
+        },
+        {
+          "date": "周四",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 7,
+          "lo": -2
+        }
+      ],
+      "air": {
+        "aqi": 200,
+        "pm25": 41,
+        "pm10": 102
+      }
+    },
+    {
+      "name": "太原",
+      "lat": 37.8706,
+      "lng": 112.5489,
+      "now": {
+        "temp": -11,
+        "feels": -18,
+        "humidity": 37,
+        "wind": 6,
+        "dir": "西北风",
+        "pressure": 944,
+        "vis": 19,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -11,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -7,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -4,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -7,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -9,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -10,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -11,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -11,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": -4,
+          "lo": -11
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
           "hi": -4,
           "lo": -11
         },
@@ -662,35 +655,42 @@
           "date": "周日",
           "key": "sunny",
           "cond": "晴",
-          "hi": 4,
-          "lo": -12
+          "hi": 3,
+          "lo": -11
         },
         {
           "date": "周一",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 4,
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 5,
           "lo": -8
         },
         {
           "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
+          "key": "partly",
+          "cond": "晴间多云",
           "hi": 5,
-          "lo": -7
+          "lo": -6
         },
         {
           "date": "周三",
           "key": "overcast",
           "cond": "阴",
-          "hi": 5,
-          "lo": -6
+          "hi": 6,
+          "lo": -4
+        },
+        {
+          "date": "周四",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 1,
+          "lo": -7
         }
       ],
       "air": {
-        "aqi": 120,
-        "pm25": 72,
-        "pm10": 76
+        "aqi": 83,
+        "pm25": 23,
+        "pm10": 73
       }
     },
     {
@@ -698,386 +698,41 @@
       "lat": 40.8426,
       "lng": 111.7492,
       "now": {
-        "temp": -14,
-        "feels": -18,
-        "humidity": 82,
+        "temp": -21,
+        "feels": -25,
+        "humidity": 48,
         "wind": 1,
-        "dir": "东南风",
-        "pressure": 905,
-        "vis": 13,
-        "condition": "阴",
-        "key": "overcast",
+        "dir": "西北风",
+        "pressure": 912,
+        "vis": 31,
+        "condition": "晴",
+        "key": "sunny",
         "precipitation": 0.0
       },
       "hourly": [
         {
           "time": "08:00",
-          "temp": -14,
-          "pop": 16
-        },
-        {
-          "time": "11:00",
-          "temp": -13,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": -10,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": -11,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": -13,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": -12,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -15,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -19,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -9,
-          "lo": -15
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -14,
-          "lo": -24
-        },
-        {
-          "date": "周六",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -16,
-          "lo": -28
-        },
-        {
-          "date": "周日",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": -16,
-          "lo": -24
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -11,
-          "lo": -21
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -7,
-          "lo": -20
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -7,
-          "lo": -17
-        }
-      ],
-      "air": {
-        "aqi": 168,
-        "pm25": 105,
-        "pm10": 115
-      }
-    },
-    {
-      "name": "沈阳",
-      "lat": 41.8057,
-      "lng": 123.4315,
-      "now": {
-        "temp": -12,
-        "feels": -16,
-        "humidity": 71,
-        "wind": 1,
-        "dir": "北风",
-        "pressure": 1029,
-        "vis": 21,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -13,
+          "temp": -21,
           "pop": 0
         },
         {
           "time": "11:00",
-          "temp": -9,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": -7,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": -7,
-          "pop": 12
-        },
-        {
-          "time": "20:00",
-          "temp": -8,
-          "pop": 6
-        },
-        {
-          "time": "23:00",
-          "temp": -10,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -12,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -15,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -6,
-          "lo": -14
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -11,
-          "lo": -19
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -12,
-          "lo": -21
-        },
-        {
-          "date": "周日",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -5,
-          "lo": -16
-        },
-        {
-          "date": "周一",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -5,
-          "lo": -14
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": -3,
-          "lo": -15
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -4,
-          "lo": -14
-        }
-      ],
-      "air": {
-        "aqi": 156,
-        "pm25": 152,
-        "pm10": 160
-      }
-    },
-    {
-      "name": "长春",
-      "lat": 43.8171,
-      "lng": 125.3235,
-      "now": {
-        "temp": -15,
-        "feels": -20,
-        "humidity": 75,
-        "wind": 2,
-        "dir": "南风",
-        "pressure": 1006,
-        "vis": 20,
-        "condition": "多云",
-        "key": "partly",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -16,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": -10,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": -9,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": -10,
-          "pop": 4
-        },
-        {
-          "time": "20:00",
-          "temp": -12,
-          "pop": 10
-        },
-        {
-          "time": "23:00",
-          "temp": -16,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -19,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -20,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -8,
-          "lo": -17
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": -16,
-          "lo": -21
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -16,
-          "lo": -22
-        },
-        {
-          "date": "周日",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -10,
-          "lo": -18
-        },
-        {
-          "date": "周一",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -9,
-          "lo": -17
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": -8,
-          "lo": -15
-        },
-        {
-          "date": "周三",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": -8,
-          "lo": -15
-        }
-      ],
-      "air": {
-        "aqi": 153,
-        "pm25": 85,
-        "pm10": 91
-      }
-    },
-    {
-      "name": "哈尔滨",
-      "lat": 45.8038,
-      "lng": 126.5349,
-      "now": {
-        "temp": -20,
-        "feels": -24,
-        "humidity": 74,
-        "wind": 2,
-        "dir": "西南风",
-        "pressure": 1018,
-        "vis": 16,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -20,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": -16,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": -13,
-          "pop": 6
-        },
-        {
-          "time": "17:00",
           "temp": -17,
           "pop": 0
         },
         {
+          "time": "14:00",
+          "temp": -16,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -18,
+          "pop": 0
+        },
+        {
           "time": "20:00",
-          "temp": -21,
+          "temp": -22,
           "pop": 0
         },
         {
@@ -1099,1797 +754,72 @@
       "daily": [
         {
           "date": "今天",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -13,
-          "lo": -24
-        },
-        {
-          "date": "周五",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -21,
-          "lo": -27
+          "key": "partly",
+          "cond": "多云",
+          "hi": -14,
+          "lo": -25
         },
         {
           "date": "周六",
           "key": "overcast",
           "cond": "阴",
-          "hi": -18,
-          "lo": -26
+          "hi": -16,
+          "lo": -28
         },
         {
           "date": "周日",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -13,
-          "lo": -22
-        },
-        {
-          "date": "周一",
           "key": "partly",
           "cond": "晴间多云",
-          "hi": -14,
+          "hi": -16,
           "lo": -24
         },
         {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -12,
+          "date": "周一",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -10,
           "lo": -21
         },
         {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -14,
-          "lo": -23
-        }
-      ],
-      "air": {
-        "aqi": 112,
-        "pm25": 69,
-        "pm10": 74
-      }
-    },
-    {
-      "name": "南京",
-      "lat": 32.0603,
-      "lng": 118.7969,
-      "now": {
-        "temp": 3,
-        "feels": 0,
-        "humidity": 89,
-        "wind": 3,
-        "dir": "北风",
-        "pressure": 1029,
-        "vis": 7,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 5,
-          "pop": 45
-        },
-        {
-          "time": "14:00",
-          "temp": 7,
-          "pop": 4
-        },
-        {
-          "time": "17:00",
-          "temp": 7,
-          "pop": 24
-        },
-        {
-          "time": "20:00",
-          "temp": 5,
-          "pop": 14
-        },
-        {
-          "time": "23:00",
-          "temp": 5,
-          "pop": 2
-        },
-        {
-          "time": "02:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 1,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 7,
-          "lo": 2
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 7,
-          "lo": -1
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 1,
-          "lo": -4
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 5,
-          "lo": -4
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 10,
-          "lo": -2
-        },
-        {
           "date": "周二",
           "key": "overcast",
           "cond": "阴",
-          "hi": 11,
-          "lo": 0
+          "hi": -6,
+          "lo": -20
         },
         {
           "date": "周三",
           "key": "overcast",
           "cond": "阴",
-          "hi": 11,
-          "lo": 2
-        }
-      ],
-      "air": {
-        "aqi": 235,
-        "pm25": 138,
-        "pm10": 142
-      }
-    },
-    {
-      "name": "杭州",
-      "lat": 30.2741,
-      "lng": 120.1551,
-      "now": {
-        "temp": 6,
-        "feels": 4,
-        "humidity": 92,
-        "wind": 2,
-        "dir": "西风",
-        "pressure": 1026,
-        "vis": 9,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 6,
-          "pop": 59
-        },
-        {
-          "time": "11:00",
-          "temp": 7,
-          "pop": 82
-        },
-        {
-          "time": "14:00",
-          "temp": 8,
-          "pop": 98
-        },
-        {
-          "time": "17:00",
-          "temp": 7,
-          "pop": 63
-        },
-        {
-          "time": "20:00",
-          "temp": 7,
-          "pop": 90
-        },
-        {
-          "time": "23:00",
-          "temp": 6,
-          "pop": 73
-        },
-        {
-          "time": "02:00",
-          "temp": 6,
-          "pop": 18
-        },
-        {
-          "time": "05:00",
-          "temp": 6,
-          "pop": 2
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "小雨",
-          "hi": 8,
-          "lo": 6
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 10,
-          "lo": 1
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 3,
-          "lo": -3
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 6,
-          "lo": -5
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 11,
-          "lo": -2
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 13,
-          "lo": -2
-        },
-        {
-          "date": "周三",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 13,
-          "lo": 2
-        }
-      ],
-      "air": {
-        "aqi": 198,
-        "pm25": 155,
-        "pm10": 160
-      }
-    },
-    {
-      "name": "合肥",
-      "lat": 31.8206,
-      "lng": 117.2272,
-      "now": {
-        "temp": 4,
-        "feels": 1,
-        "humidity": 77,
-        "wind": 3,
-        "dir": "北风",
-        "pressure": 1026,
-        "vis": 11,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 4,
-          "pop": 8
-        },
-        {
-          "time": "11:00",
-          "temp": 6,
-          "pop": 6
-        },
-        {
-          "time": "14:00",
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 6,
-          "pop": 2
-        },
-        {
-          "time": "20:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 0,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 7,
-          "lo": 2
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 6,
-          "lo": -2
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 2,
-          "lo": -4
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 7,
-          "lo": -4
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 10,
-          "lo": -2
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": -1
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": 1
-        }
-      ],
-      "air": {
-        "aqi": 184,
-        "pm25": 118,
-        "pm10": 122
-      }
-    },
-    {
-      "name": "福州",
-      "lat": 26.0745,
-      "lng": 119.2965,
-      "now": {
-        "temp": 17,
-        "feels": 18,
-        "humidity": 85,
-        "wind": 1,
-        "dir": "北风",
-        "pressure": 1024,
-        "vis": 14,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 16,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 17,
-          "pop": 2
-        },
-        {
-          "time": "14:00",
-          "temp": 19,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 16,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 16,
-          "pop": 6
-        },
-        {
-          "time": "02:00",
-          "temp": 15,
-          "pop": 24
-        },
-        {
-          "time": "05:00",
-          "temp": 15,
-          "pop": 31
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 20,
-          "lo": 16
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 16,
-          "lo": 12
-        },
-        {
-          "date": "周六",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": 6
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 10,
-          "lo": 4
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 14,
-          "lo": 3
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 20,
-          "lo": 7
-        },
-        {
-          "date": "周三",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 18,
-          "lo": 13
-        }
-      ],
-      "air": {
-        "aqi": 169,
-        "pm25": 59,
-        "pm10": 64
-      }
-    },
-    {
-      "name": "南昌",
-      "lat": 28.6829,
-      "lng": 115.8582,
-      "now": {
-        "temp": 6,
-        "feels": 4,
-        "humidity": 84,
-        "wind": 3,
-        "dir": "北风",
-        "pressure": 1027,
-        "vis": 8,
-        "condition": "毛毛雨",
-        "key": "rain",
-        "precipitation": 0.03
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 6,
-          "pop": 33
-        },
-        {
-          "time": "11:00",
-          "temp": 8,
-          "pop": 8
-        },
-        {
-          "time": "14:00",
-          "temp": 9,
-          "pop": 25
-        },
-        {
-          "time": "17:00",
-          "temp": 8,
-          "pop": 51
-        },
-        {
-          "time": "20:00",
-          "temp": 8,
-          "pop": 31
-        },
-        {
-          "time": "23:00",
-          "temp": 8,
-          "pop": 20
-        },
-        {
-          "time": "02:00",
-          "temp": 6,
-          "pop": 2
-        },
-        {
-          "time": "05:00",
-          "temp": 6,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 9,
-          "lo": 6
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 11,
-          "lo": 4
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 6,
-          "lo": 0
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 7,
-          "lo": -1
-        },
-        {
-          "date": "周一",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 11,
-          "lo": 0
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 14,
-          "lo": 3
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": 6
-        }
-      ],
-      "air": {
-        "aqi": 165,
-        "pm25": 92,
-        "pm10": 93
-      }
-    },
-    {
-      "name": "济南",
-      "lat": 36.6512,
-      "lng": 117.1201,
-      "now": {
-        "temp": -1,
-        "feels": -5,
-        "humidity": 50,
-        "wind": 2,
-        "dir": "东北风",
-        "pressure": 1016,
-        "vis": 15,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -1,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 1,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 0,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -1,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -1,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 4,
-          "lo": -2
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 0,
-          "lo": -7
-        },
-        {
-          "date": "周六",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -1,
-          "lo": -9
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 4,
-          "lo": -5
-        },
-        {
-          "date": "周一",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 5,
-          "lo": -2
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 7,
-          "lo": -3
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 6,
-          "lo": -2
-        }
-      ],
-      "air": {
-        "aqi": 199,
-        "pm25": 115,
-        "pm10": 122
-      }
-    },
-    {
-      "name": "郑州",
-      "lat": 34.7466,
-      "lng": 113.6254,
-      "now": {
-        "temp": 0,
-        "feels": -3,
-        "humidity": 89,
-        "wind": 2,
-        "dir": "西风",
-        "pressure": 1020,
-        "vis": 8,
-        "condition": "晴",
-        "key": "sunny",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -1,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 2,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 6,
-          "lo": -1
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 5,
-          "lo": -3
-        },
-        {
-          "date": "周六",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 3,
-          "lo": -4
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 8,
-          "lo": -2
-        },
-        {
-          "date": "周一",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 7,
-          "lo": -1
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 6,
-          "lo": -2
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 6,
-          "lo": -2
-        }
-      ],
-      "air": {
-        "aqi": 218,
-        "pm25": 196,
-        "pm10": 201
-      }
-    },
-    {
-      "name": "武汉",
-      "lat": 30.5928,
-      "lng": 114.3055,
-      "now": {
-        "temp": 6,
-        "feels": 3,
-        "humidity": 80,
-        "wind": 3,
-        "dir": "北风",
-        "pressure": 1027,
-        "vis": 10,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 6,
-          "pop": 10
-        },
-        {
-          "time": "11:00",
-          "temp": 8,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 9,
-          "pop": 12
-        },
-        {
-          "time": "17:00",
-          "temp": 8,
-          "pop": 14
-        },
-        {
-          "time": "20:00",
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 6,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 2,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 9,
-          "lo": 6
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 9,
-          "lo": 1
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 4,
-          "lo": -2
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 7,
-          "lo": -1
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 11,
-          "lo": 0
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 13,
-          "lo": 2
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 14,
-          "lo": 2
-        }
-      ],
-      "air": {
-        "aqi": 232,
-        "pm25": 133,
-        "pm10": 135
-      }
-    },
-    {
-      "name": "长沙",
-      "lat": 28.2282,
-      "lng": 112.9388,
-      "now": {
-        "temp": 5,
-        "feels": 3,
-        "humidity": 96,
-        "wind": 3,
-        "dir": "西北风",
-        "pressure": 1022,
-        "vis": 4,
-        "condition": "毛毛雨",
-        "key": "rain",
-        "precipitation": 0.03
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 5,
-          "pop": 41
-        },
-        {
-          "time": "11:00",
-          "temp": 6,
-          "pop": 27
-        },
-        {
-          "time": "14:00",
-          "temp": 7,
-          "pop": 59
-        },
-        {
-          "time": "17:00",
-          "temp": 7,
-          "pop": 37
-        },
-        {
-          "time": "20:00",
-          "temp": 7,
-          "pop": 2
-        },
-        {
-          "time": "23:00",
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 6,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 6,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 7,
-          "lo": 5
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 10,
-          "lo": 3
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 7,
-          "lo": 0
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 9,
-          "lo": -2
-        },
-        {
-          "date": "周一",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 13,
-          "lo": 0
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 14,
-          "lo": 2
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": 3
-        }
-      ],
-      "air": {
-        "aqi": 168,
-        "pm25": 87,
-        "pm10": 87
-      }
-    },
-    {
-      "name": "广州",
-      "lat": 23.1291,
-      "lng": 113.2644,
-      "now": {
-        "temp": 15,
-        "feels": 14,
-        "humidity": 85,
-        "wind": 3,
-        "dir": "北风",
-        "pressure": 1020,
-        "vis": 12,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 15,
-          "pop": 8
-        },
-        {
-          "time": "11:00",
-          "temp": 17,
-          "pop": 29
-        },
-        {
-          "time": "14:00",
-          "temp": 18,
-          "pop": 12
-        },
-        {
-          "time": "17:00",
-          "temp": 16,
-          "pop": 16
-        },
-        {
-          "time": "20:00",
-          "temp": 16,
-          "pop": 12
-        },
-        {
-          "time": "23:00",
-          "temp": 15,
-          "pop": 33
-        },
-        {
-          "time": "02:00",
-          "temp": 14,
-          "pop": 39
-        },
-        {
-          "time": "05:00",
-          "temp": 13,
-          "pop": 31
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 18,
-          "lo": 14
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 16,
-          "lo": 11
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 14,
-          "lo": 7
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 14,
-          "lo": 4
-        },
-        {
-          "date": "周一",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 17,
-          "lo": 4
-        },
-        {
-          "date": "周二",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 16,
-          "lo": 12
-        },
-        {
-          "date": "周三",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 22,
-          "lo": 14
-        }
-      ],
-      "air": {
-        "aqi": 116,
-        "pm25": 46,
-        "pm10": 46
-      }
-    },
-    {
-      "name": "南宁",
-      "lat": 22.817,
-      "lng": 108.3665,
-      "now": {
-        "temp": 12,
-        "feels": 12,
-        "humidity": 81,
-        "wind": 1,
-        "dir": "北风",
-        "pressure": 1014,
-        "vis": 14,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 15,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 16,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 14,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 14,
-          "pop": 8
-        },
-        {
-          "time": "05:00",
-          "temp": 13,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 18,
-          "lo": 12
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 18,
-          "lo": 12
-        },
-        {
-          "date": "周六",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 15,
-          "lo": 8
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 15,
-          "lo": 5
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 17,
-          "lo": 5
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 20,
-          "lo": 8
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 22,
-          "lo": 12
-        }
-      ],
-      "air": {
-        "aqi": 62,
-        "pm25": 20,
-        "pm10": 20
-      }
-    },
-    {
-      "name": "海口",
-      "lat": 20.0442,
-      "lng": 110.1999,
-      "now": {
-        "temp": 19,
-        "feels": 20,
-        "humidity": 93,
-        "wind": 4,
-        "dir": "北风",
-        "pressure": 1019,
-        "vis": 8,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 19,
-          "pop": 43
-        },
-        {
-          "time": "11:00",
-          "temp": 21,
-          "pop": 31
-        },
-        {
-          "time": "14:00",
-          "temp": 21,
-          "pop": 31
-        },
-        {
-          "time": "17:00",
-          "temp": 21,
-          "pop": 33
-        },
-        {
-          "time": "20:00",
-          "temp": 20,
-          "pop": 24
-        },
-        {
-          "time": "23:00",
-          "temp": 20,
-          "pop": 18
-        },
-        {
-          "time": "02:00",
-          "temp": 20,
-          "pop": 47
-        },
-        {
-          "time": "05:00",
-          "temp": 19,
-          "pop": 55
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "较强毛毛雨",
-          "hi": 22,
-          "lo": 19
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 20,
-          "lo": 18
-        },
-        {
-          "date": "周六",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 19,
-          "lo": 16
-        },
-        {
-          "date": "周日",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 16,
-          "lo": 13
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 20,
-          "lo": 13
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 21,
-          "lo": 17
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 24,
-          "lo": 18
-        }
-      ],
-      "air": {
-        "aqi": 72,
-        "pm25": 26,
-        "pm10": 28
-      }
-    },
-    {
-      "name": "成都",
-      "lat": 30.5728,
-      "lng": 104.0668,
-      "now": {
-        "temp": 5,
-        "feels": 2,
-        "humidity": 78,
-        "wind": 2,
-        "dir": "北风",
-        "pressure": 972,
-        "vis": 12,
-        "condition": "多云",
-        "key": "partly",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 8,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 11,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 5,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 3,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 11,
-          "lo": 4
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 10,
-          "lo": 2
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 9,
-          "lo": 0
-        },
-        {
-          "date": "周日",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 10,
-          "lo": -2
-        },
-        {
-          "date": "周一",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 11,
-          "lo": 0
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 13,
-          "lo": 1
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": 3
-        }
-      ],
-      "air": {
-        "aqi": 160,
-        "pm25": 84,
-        "pm10": 87
-      }
-    },
-    {
-      "name": "贵阳",
-      "lat": 26.647,
-      "lng": 106.6302,
-      "now": {
-        "temp": 3,
-        "feels": 0,
-        "humidity": 97,
-        "wind": 3,
-        "dir": "东北风",
-        "pressure": 880,
-        "vis": 4,
-        "condition": "毛毛雨",
-        "key": "rain",
-        "precipitation": 0.05
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 3,
-          "pop": 63
-        },
-        {
-          "time": "11:00",
-          "temp": 4,
-          "pop": 96
-        },
-        {
-          "time": "14:00",
-          "temp": 4,
-          "pop": 69
-        },
-        {
-          "time": "17:00",
-          "temp": 4,
-          "pop": 2
-        },
-        {
-          "time": "20:00",
-          "temp": 4,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 3,
-          "pop": 4
-        },
-        {
-          "time": "02:00",
-          "temp": 2,
-          "pop": 2
-        },
-        {
-          "time": "05:00",
-          "temp": 2,
-          "pop": 2
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 4,
-          "lo": 3
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 6,
-          "lo": 2
-        },
-        {
-          "date": "周六",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 5,
-          "lo": 0
-        },
-        {
-          "date": "周日",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 10,
-          "lo": -2
-        },
-        {
-          "date": "周一",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 12,
-          "lo": 0
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 13,
-          "lo": 2
-        },
-        {
-          "date": "周三",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 13,
-          "lo": 5
-        }
-      ],
-      "air": {
-        "aqi": 74,
-        "pm25": 22,
-        "pm10": 22
-      }
-    },
-    {
-      "name": "昆明",
-      "lat": 25.0389,
-      "lng": 102.7183,
-      "now": {
-        "temp": 7,
-        "feels": 6,
-        "humidity": 94,
-        "wind": 1,
-        "dir": "西风",
-        "pressure": 814,
-        "vis": 12,
-        "condition": "多云",
-        "key": "partly",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 13,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 18,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 20,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 16,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 12,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 10,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": 9,
-          "pop": 2
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 20,
-          "lo": 7
-        },
-        {
-          "date": "周五",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 12,
-          "lo": 8
-        },
-        {
-          "date": "周六",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 10,
-          "lo": 5
-        },
-        {
-          "date": "周日",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 17,
-          "lo": 5
+          "hi": -7,
+          "lo": -18
         },
         {
-          "date": "周一",
+          "date": "周四",
           "key": "overcast",
           "cond": "雾",
-          "hi": 23,
-          "lo": 5
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 24,
-          "lo": 7
-        },
-        {
-          "date": "周三",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 24,
-          "lo": 9
+          "hi": -6,
+          "lo": -20
         }
       ],
       "air": {
-        "aqi": 86,
-        "pm25": 50,
-        "pm10": 51
+        "aqi": 111,
+        "pm25": 26,
+        "pm10": 26
       }
     },
     {
-      "name": "拉萨",
-      "lat": 29.652,
-      "lng": 91.1721,
+      "name": "沈阳",
+      "lat": 41.8057,
+      "lng": 123.4315,
       "now": {
-        "temp": 1,
-        "feels": -2,
-        "humidity": 38,
-        "wind": 1,
+        "temp": -16,
+        "feels": -22,
+        "humidity": 62,
+        "wind": 5,
         "dir": "北风",
-        "pressure": 658,
-        "vis": 59,
+        "pressure": 1028,
+        "vis": 21,
         "condition": "晴间多云",
         "key": "partly",
         "precipitation": 0.0
@@ -2897,597 +827,137 @@
       "hourly": [
         {
           "time": "08:00",
-          "temp": 2,
+          "temp": -17,
           "pop": 0
         },
         {
           "time": "11:00",
-          "temp": 7,
+          "temp": -15,
           "pop": 0
         },
         {
           "time": "14:00",
-          "temp": 11,
+          "temp": -15,
           "pop": 0
         },
         {
           "time": "17:00",
-          "temp": 12,
+          "temp": -16,
           "pop": 0
         },
         {
           "time": "20:00",
-          "temp": 5,
+          "temp": -18,
           "pop": 0
         },
         {
           "time": "23:00",
-          "temp": 3,
+          "temp": -19,
           "pop": 0
         },
         {
           "time": "02:00",
-          "temp": 3,
+          "temp": -20,
           "pop": 0
         },
         {
           "time": "05:00",
-          "temp": 2,
+          "temp": -20,
           "pop": 0
         }
       ],
       "daily": [
         {
           "date": "今天",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 12,
-          "lo": 1
-        },
-        {
-          "date": "周五",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 11,
-          "lo": 1
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -11,
+          "lo": -19
         },
         {
           "date": "周六",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 12,
-          "lo": 2
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": -12,
+          "lo": -21
         },
         {
           "date": "周日",
           "key": "overcast",
           "cond": "阴",
-          "hi": 12,
-          "lo": 2
+          "hi": -5,
+          "lo": -16
         },
         {
           "date": "周一",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 11,
-          "lo": 2
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 11,
-          "lo": -3
-        },
-        {
-          "date": "周三",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 8,
-          "lo": -4
-        }
-      ],
-      "air": {
-        "aqi": 46,
-        "pm25": 5,
-        "pm10": 5
-      }
-    },
-    {
-      "name": "西安",
-      "lat": 34.3416,
-      "lng": 108.9398,
-      "now": {
-        "temp": 0,
-        "feels": -5,
-        "humidity": 76,
-        "wind": 4,
-        "dir": "南风",
-        "pressure": 988,
-        "vis": 14,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -1,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": 3,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": 7,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": 6,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": 2,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": 0,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": 0,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -1,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 7,
-          "lo": -2
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 3,
-          "lo": -2
-        },
-        {
-          "date": "周六",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 3,
-          "lo": -4
-        },
-        {
-          "date": "周日",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": 4,
-          "lo": -5
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": 6,
-          "lo": -3
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 6,
-          "lo": -3
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 6,
-          "lo": -2
-        }
-      ],
-      "air": {
-        "aqi": 220,
-        "pm25": 157,
-        "pm10": 162
-      }
-    },
-    {
-      "name": "兰州",
-      "lat": 36.0611,
-      "lng": 103.8343,
-      "now": {
-        "temp": -10,
-        "feels": -13,
-        "humidity": 78,
-        "wind": 1,
-        "dir": "东北风",
-        "pressure": 859,
-        "vis": 16,
-        "condition": "多云",
-        "key": "partly",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -10,
-          "pop": 0
-        },
-        {
-          "time": "11:00",
-          "temp": -5,
-          "pop": 2
-        },
-        {
-          "time": "14:00",
-          "temp": -4,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": -4,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": -7,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": -7,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -8,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -11,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -4,
-          "lo": -10
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -4,
-          "lo": -13
-        },
-        {
-          "date": "周六",
           "key": "partly",
           "cond": "多云",
           "hi": -5,
           "lo": -14
         },
         {
-          "date": "周日",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -2,
-          "lo": -12
-        },
-        {
-          "date": "周一",
+          "date": "周二",
           "key": "sunny",
           "cond": "晴",
-          "hi": 0,
-          "lo": -11
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": 0,
-          "lo": -12
+          "hi": -3,
+          "lo": -15
         },
         {
           "date": "周三",
           "key": "overcast",
           "cond": "阴",
-          "hi": -2,
+          "hi": 4,
           "lo": -9
+        },
+        {
+          "date": "周四",
+          "key": "snow",
+          "cond": "小雪",
+          "hi": -1,
+          "lo": -10
         }
       ],
       "air": {
-        "aqi": 156,
-        "pm25": 79,
-        "pm10": 88
+        "aqi": 160,
+        "pm25": 39,
+        "pm10": 40
       }
     },
     {
-      "name": "西宁",
-      "lat": 36.6171,
-      "lng": 101.7782,
+      "name": "长春",
+      "lat": 43.8171,
+      "lng": 125.3235,
       "now": {
-        "temp": -14,
-        "feels": -18,
-        "humidity": 88,
-        "wind": 1,
-        "dir": "东南风",
-        "pressure": 780,
-        "vis": 1,
-        "condition": "阴",
-        "key": "overcast",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
-          "temp": -14,
-          "pop": 2
-        },
-        {
-          "time": "11:00",
-          "temp": -11,
-          "pop": 4
-        },
-        {
-          "time": "14:00",
-          "temp": -9,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": -9,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": -12,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": -13,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -14,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -15,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -8,
-          "lo": -15
-        },
-        {
-          "date": "周五",
-          "key": "snow",
-          "cond": "小雪",
-          "hi": -11,
-          "lo": -18
-        },
-        {
-          "date": "周六",
-          "key": "overcast",
-          "cond": "雾",
-          "hi": -9,
-          "lo": -21
-        },
-        {
-          "date": "周日",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -2,
-          "lo": -20
-        },
-        {
-          "date": "周一",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -2,
-          "lo": -15
-        },
-        {
-          "date": "周二",
-          "key": "overcast",
-          "cond": "雾",
-          "hi": 2,
-          "lo": -16
-        },
-        {
-          "date": "周三",
-          "key": "overcast",
-          "cond": "雾",
-          "hi": -6,
-          "lo": -14
-        }
-      ],
-      "air": {
-        "aqi": 158,
-        "pm25": 58,
-        "pm10": 62
-      }
-    },
-    {
-      "name": "银川",
-      "lat": 38.4872,
-      "lng": 106.2309,
-      "now": {
-        "temp": -12,
-        "feels": -17,
-        "humidity": 86,
-        "wind": 4,
-        "dir": "东南风",
-        "pressure": 902,
-        "vis": 19,
-        "condition": "多云",
+        "temp": -22,
+        "feels": -27,
+        "humidity": 59,
+        "wind": 3,
+        "dir": "北风",
+        "pressure": 1005,
+        "vis": 23,
+        "condition": "晴间多云",
         "key": "partly",
         "precipitation": 0.0
       },
       "hourly": [
         {
           "time": "08:00",
-          "temp": -12,
+          "temp": -22,
           "pop": 0
         },
         {
           "time": "11:00",
-          "temp": -7,
-          "pop": 0
-        },
-        {
-          "time": "14:00",
-          "temp": -3,
-          "pop": 0
-        },
-        {
-          "time": "17:00",
-          "temp": -5,
-          "pop": 0
-        },
-        {
-          "time": "20:00",
-          "temp": -8,
-          "pop": 0
-        },
-        {
-          "time": "23:00",
-          "temp": -13,
-          "pop": 0
-        },
-        {
-          "time": "02:00",
-          "temp": -13,
-          "pop": 0
-        },
-        {
-          "time": "05:00",
-          "temp": -16,
-          "pop": 0
-        }
-      ],
-      "daily": [
-        {
-          "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": -3,
-          "lo": -14
-        },
-        {
-          "date": "周五",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -10,
-          "lo": -16
-        },
-        {
-          "date": "周六",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -8,
-          "lo": -22
-        },
-        {
-          "date": "周日",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -2,
-          "lo": -19
-        },
-        {
-          "date": "周一",
-          "key": "partly",
-          "cond": "晴间多云",
-          "hi": -2,
-          "lo": -15
-        },
-        {
-          "date": "周二",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -1,
-          "lo": -15
-        },
-        {
-          "date": "周三",
-          "key": "partly",
-          "cond": "多云",
-          "hi": -2,
-          "lo": -13
-        }
-      ],
-      "air": {
-        "aqi": 153,
-        "pm25": 54,
-        "pm10": 60
-      }
-    },
-    {
-      "name": "乌鲁木齐",
-      "lat": 43.8256,
-      "lng": 87.6168,
-      "now": {
-        "temp": -18,
-        "feels": -23,
-        "humidity": 61,
-        "wind": 2,
-        "dir": "南风",
-        "pressure": 943,
-        "vis": 28,
-        "condition": "晴",
-        "key": "sunny",
-        "precipitation": 0.0
-      },
-      "hourly": [
-        {
-          "time": "08:00",
           "temp": -19,
           "pop": 0
         },
         {
-          "time": "11:00",
+          "time": "14:00",
           "temp": -18,
           "pop": 0
         },
         {
-          "time": "14:00",
-          "temp": -14,
-          "pop": 0
-        },
-        {
           "time": "17:00",
-          "temp": -17,
+          "temp": -19,
           "pop": 0
         },
         {
@@ -3515,21 +985,129 @@
         {
           "date": "今天",
           "key": "partly",
-          "cond": "晴间多云",
-          "hi": -14,
+          "cond": "多云",
+          "hi": -18,
           "lo": -22
         },
         {
-          "date": "周五",
+          "date": "周六",
           "key": "partly",
-          "cond": "多云",
-          "hi": -18,
-          "lo": -23
+          "cond": "晴间多云",
+          "hi": -15,
+          "lo": -22
+        },
+        {
+          "date": "周日",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -9,
+          "lo": -18
+        },
+        {
+          "date": "周一",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -8,
+          "lo": -16
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": -7,
+          "lo": -15
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -2,
+          "lo": -12
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -4,
+          "lo": -18
+        }
+      ],
+      "air": {
+        "aqi": 130,
+        "pm25": 35,
+        "pm10": 39
+      }
+    },
+    {
+      "name": "哈尔滨",
+      "lat": 45.8038,
+      "lng": 126.5349,
+      "now": {
+        "temp": -26,
+        "feels": -31,
+        "humidity": 68,
+        "wind": 3,
+        "dir": "西北风",
+        "pressure": 1017,
+        "vis": 20,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -26,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -23,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -21,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -23,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -24,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -25,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -25,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -24,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": -21,
+          "lo": -27
         },
         {
           "date": "周六",
-          "key": "overcast",
-          "cond": "雾",
+          "key": "partly",
+          "cond": "多云",
           "hi": -18,
           "lo": -25
         },
@@ -3538,48 +1116,745 @@
           "key": "overcast",
           "cond": "阴",
           "hi": -12,
-          "lo": -20
+          "lo": -21
         },
         {
           "date": "周一",
           "key": "overcast",
           "cond": "阴",
-          "hi": -12,
+          "hi": -13,
+          "lo": -22
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": -11,
+          "lo": -20
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -6,
           "lo": -18
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -8,
+          "lo": -22
+        }
+      ],
+      "air": {
+        "aqi": 132,
+        "pm25": 47,
+        "pm10": 51
+      }
+    },
+    {
+      "name": "南京",
+      "lat": 32.0603,
+      "lng": 118.7969,
+      "now": {
+        "temp": 2,
+        "feels": -2,
+        "humidity": 80,
+        "wind": 4,
+        "dir": "西北风",
+        "pressure": 1030,
+        "vis": 12,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -1,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -4,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 7,
+          "lo": -1
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 1,
+          "lo": -4
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 5,
+          "lo": -4
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 10,
+          "lo": -1
         },
         {
           "date": "周二",
           "key": "overcast",
           "cond": "阴",
-          "hi": -9,
-          "lo": -15
+          "hi": 11,
+          "lo": 0
         },
         {
           "date": "周三",
-          "key": "sunny",
-          "cond": "晴",
-          "hi": -10,
-          "lo": -17
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 2
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 11,
+          "lo": 2
         }
       ],
       "air": {
-        "aqi": 160,
-        "pm25": 48,
-        "pm10": 50
+        "aqi": 174,
+        "pm25": 88,
+        "pm10": 92
       }
     },
     {
-      "name": "中国香港",
-      "lat": 22.3193,
-      "lng": 114.1694,
+      "name": "杭州",
+      "lat": 30.2741,
+      "lng": 120.1551,
       "now": {
-        "temp": 19,
-        "feels": 20,
-        "humidity": 79,
-        "wind": 2,
+        "temp": 6,
+        "feels": 2,
+        "humidity": 83,
+        "wind": 5,
+        "dir": "西北风",
+        "pressure": 1029,
+        "vis": 12,
+        "condition": "多云",
+        "key": "partly",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 6,
+          "pop": 6
+        },
+        {
+          "time": "11:00",
+          "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 0,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -2,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 10,
+          "lo": 2
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 3,
+          "lo": -3
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 6,
+          "lo": -5
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 11,
+          "lo": -3
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 13,
+          "lo": -1
+        },
+        {
+          "date": "周三",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 12,
+          "lo": 1
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 13,
+          "lo": 5
+        }
+      ],
+      "air": {
+        "aqi": 162,
+        "pm25": 48,
+        "pm10": 52
+      }
+    },
+    {
+      "name": "合肥",
+      "lat": 31.8206,
+      "lng": 117.2272,
+      "now": {
+        "temp": 2,
+        "feels": -2,
+        "humidity": 85,
+        "wind": 4,
+        "dir": "西北风",
+        "pressure": 1029,
+        "vis": 10,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 0,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -1,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -3,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -4,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 6,
+          "lo": -2
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 2,
+          "lo": -5
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 7,
+          "lo": -4
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 9,
+          "lo": -2
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 11,
+          "lo": 0
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 11,
+          "lo": 1
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 10,
+          "lo": 1
+        }
+      ],
+      "air": {
+        "aqi": 178,
+        "pm25": 111,
+        "pm10": 113
+      }
+    },
+    {
+      "name": "福州",
+      "lat": 26.0745,
+      "lng": 119.2965,
+      "now": {
+        "temp": 15,
+        "feels": 14,
+        "humidity": 83,
+        "wind": 3,
+        "dir": "西北风",
+        "pressure": 1022,
+        "vis": 5,
+        "condition": "毛毛雨",
+        "key": "rain",
+        "precipitation": 0.13
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 15,
+          "pop": 47
+        },
+        {
+          "time": "11:00",
+          "temp": 14,
+          "pop": 27
+        },
+        {
+          "time": "14:00",
+          "temp": 14,
+          "pop": 20
+        },
+        {
+          "time": "17:00",
+          "temp": 13,
+          "pop": 59
+        },
+        {
+          "time": "20:00",
+          "temp": 12,
+          "pop": 63
+        },
+        {
+          "time": "23:00",
+          "temp": 12,
+          "pop": 59
+        },
+        {
+          "time": "02:00",
+          "temp": 11,
+          "pop": 16
+        },
+        {
+          "time": "05:00",
+          "temp": 9,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 18,
+          "lo": 12
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 6
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 10,
+          "lo": 4
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 15,
+          "lo": 4
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 18,
+          "lo": 8
+        },
+        {
+          "date": "周三",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 21,
+          "lo": 14
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 22,
+          "lo": 12
+        }
+      ],
+      "air": {
+        "aqi": 157,
+        "pm25": 57,
+        "pm10": 58
+      }
+    },
+    {
+      "name": "南昌",
+      "lat": 28.6829,
+      "lng": 115.8582,
+      "now": {
+        "temp": 6,
+        "feels": 3,
+        "humidity": 75,
+        "wind": 4,
         "dir": "北风",
-        "pressure": 1018,
-        "vis": 16,
+        "pressure": 1031,
+        "vis": 13,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 1,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 11,
+          "lo": 4
+        },
+        {
+          "date": "周六",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 6,
+          "lo": 0
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 8,
+          "lo": 0
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 11,
+          "lo": 0
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 3
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 5
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 7
+        }
+      ],
+      "air": {
+        "aqi": 169,
+        "pm25": 95,
+        "pm10": 96
+      }
+    },
+    {
+      "name": "济南",
+      "lat": 36.6512,
+      "lng": 117.1201,
+      "now": {
+        "temp": -2,
+        "feels": -8,
+        "humidity": 46,
+        "wind": 5,
+        "dir": "北风",
+        "pressure": 1020,
+        "vis": 14,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -5,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -7,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -7,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -8,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -8,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 0,
+          "lo": -7
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -1,
+          "lo": -9
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 4,
+          "lo": -4
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 5,
+          "lo": -2
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 7,
+          "lo": -1
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 8,
+          "lo": -1
+        },
+        {
+          "date": "周四",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 5,
+          "lo": -4
+        }
+      ],
+      "air": {
+        "aqi": 198,
+        "pm25": 32,
+        "pm10": 40
+      }
+    },
+    {
+      "name": "郑州",
+      "lat": 34.7466,
+      "lng": 113.6254,
+      "now": {
+        "temp": 0,
+        "feels": -7,
+        "humidity": 30,
+        "wind": 7,
+        "dir": "西北风",
+        "pressure": 1025,
+        "vis": 14,
         "condition": "晴间多云",
         "key": "partly",
         "precipitation": 0.0
@@ -3587,37 +1862,612 @@
       "hourly": [
         {
           "time": "08:00",
-          "temp": 18,
+          "temp": 0,
           "pop": 0
         },
         {
           "time": "11:00",
-          "temp": 23,
+          "temp": 2,
           "pop": 0
         },
         {
           "time": "14:00",
-          "temp": 23,
+          "temp": 4,
           "pop": 0
         },
         {
           "time": "17:00",
-          "temp": 21,
+          "temp": 3,
           "pop": 0
         },
         {
           "time": "20:00",
-          "temp": 19,
+          "temp": -2,
           "pop": 0
         },
         {
           "time": "23:00",
-          "temp": 18,
+          "temp": -3,
           "pop": 0
         },
         {
           "time": "02:00",
-          "temp": 18,
+          "temp": -4,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -4,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 4,
+          "lo": -3
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 2,
+          "lo": -4
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 8,
+          "lo": -2
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 8,
+          "lo": -1
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 6,
+          "lo": -2
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 8,
+          "lo": -2
+        },
+        {
+          "date": "周四",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 8,
+          "lo": 0
+        }
+      ],
+      "air": {
+        "aqi": 179,
+        "pm25": 17,
+        "pm10": 18
+      }
+    },
+    {
+      "name": "武汉",
+      "lat": 30.5928,
+      "lng": 114.3055,
+      "now": {
+        "temp": 4,
+        "feels": 0,
+        "humidity": 72,
+        "wind": 4,
+        "dir": "北风",
+        "pressure": 1034,
+        "vis": 11,
+        "condition": "晴间多云",
+        "key": "partly",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 8,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 0,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -2,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 8,
+          "lo": 1
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 5,
+          "lo": -2
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 8,
+          "lo": -1
+        },
+        {
+          "date": "周一",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 12,
+          "lo": 0
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 13,
+          "lo": 2
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 3
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 2
+        }
+      ],
+      "air": {
+        "aqi": 203,
+        "pm25": 133,
+        "pm10": 134
+      }
+    },
+    {
+      "name": "长沙",
+      "lat": 28.2282,
+      "lng": 112.9388,
+      "now": {
+        "temp": 5,
+        "feels": 2,
+        "humidity": 86,
+        "wind": 4,
+        "dir": "北风",
+        "pressure": 1028,
+        "vis": 10,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 0,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 11,
+          "lo": 3
+        },
+        {
+          "date": "周六",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 7,
+          "lo": -1
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 9,
+          "lo": -2
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 13,
+          "lo": 0
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 2
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 3
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 11,
+          "lo": 4
+        }
+      ],
+      "air": {
+        "aqi": 162,
+        "pm25": 99,
+        "pm10": 99
+      }
+    },
+    {
+      "name": "广州",
+      "lat": 23.1291,
+      "lng": 113.2644,
+      "now": {
+        "temp": 11,
+        "feels": 8,
+        "humidity": 83,
+        "wind": 5,
+        "dir": "北风",
+        "pressure": 1023,
+        "vis": 6,
+        "condition": "毛毛雨",
+        "key": "rain",
+        "precipitation": 0.08
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 11,
+          "pop": 59
+        },
+        {
+          "time": "11:00",
+          "temp": 12,
+          "pop": 4
+        },
+        {
+          "time": "14:00",
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 8,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 15,
+          "lo": 10
+        },
+        {
+          "date": "周六",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 13,
+          "lo": 7
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 14,
+          "lo": 4
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 17,
+          "lo": 4
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 19,
+          "lo": 12
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 23,
+          "lo": 15
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 23,
+          "lo": 14
+        }
+      ],
+      "air": {
+        "aqi": 102,
+        "pm25": 19,
+        "pm10": 19
+      }
+    },
+    {
+      "name": "南宁",
+      "lat": 22.817,
+      "lng": 108.3665,
+      "now": {
+        "temp": 11,
+        "feels": 8,
+        "humidity": 74,
+        "wind": 3,
+        "dir": "西北风",
+        "pressure": 1018,
+        "vis": 16,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 14,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 16,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 16,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 12,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 8,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 17,
+          "lo": 10
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 7
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 15,
+          "lo": 5
+        },
+        {
+          "date": "周一",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 18,
+          "lo": 5
+        },
+        {
+          "date": "周二",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 17,
+          "lo": 10
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 21,
+          "lo": 11
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 20,
+          "lo": 14
+        }
+      ],
+      "air": {
+        "aqi": 65,
+        "pm25": 8,
+        "pm10": 8
+      }
+    },
+    {
+      "name": "海口",
+      "lat": 20.0442,
+      "lng": 110.1999,
+      "now": {
+        "temp": 16,
+        "feels": 15,
+        "humidity": 90,
+        "wind": 6,
+        "dir": "北风",
+        "pressure": 1021,
+        "vis": 7,
+        "condition": "毛毛雨",
+        "key": "rain",
+        "precipitation": 0.03
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 17,
+          "pop": 88
+        },
+        {
+          "time": "11:00",
+          "temp": 17,
+          "pop": 65
+        },
+        {
+          "time": "14:00",
+          "temp": 17,
+          "pop": 33
+        },
+        {
+          "time": "17:00",
+          "temp": 17,
+          "pop": 16
+        },
+        {
+          "time": "20:00",
+          "temp": 17,
+          "pop": 6
+        },
+        {
+          "time": "23:00",
+          "temp": 17,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 16,
           "pop": 0
         },
         {
@@ -3629,16 +2479,1159 @@
       "daily": [
         {
           "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 24,
-          "lo": 17
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 20,
+          "lo": 16
         },
         {
-          "date": "周五",
+          "date": "周六",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 17,
+          "lo": 15
+        },
+        {
+          "date": "周日",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 16,
+          "lo": 14
+        },
+        {
+          "date": "周一",
           "key": "overcast",
           "cond": "阴",
-          "hi": 18,
+          "hi": 23,
+          "lo": 14
+        },
+        {
+          "date": "周二",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 22,
+          "lo": 16
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 25,
+          "lo": 18
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 24,
+          "lo": 18
+        }
+      ],
+      "air": {
+        "aqi": 77,
+        "pm25": 10,
+        "pm10": 10
+      }
+    },
+    {
+      "name": "成都",
+      "lat": 30.5728,
+      "lng": 104.0668,
+      "now": {
+        "temp": 2,
+        "feels": -1,
+        "humidity": 60,
+        "wind": 3,
+        "dir": "北风",
+        "pressure": 977,
+        "vis": 14,
+        "condition": "多云",
+        "key": "partly",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 1,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 10,
+          "lo": 2
+        },
+        {
+          "date": "周六",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 9,
+          "lo": 1
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 10,
+          "lo": -1
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 11,
+          "lo": 0
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 13,
+          "lo": 1
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 14,
+          "lo": 2
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 5
+        }
+      ],
+      "air": {
+        "aqi": 171,
+        "pm25": 160,
+        "pm10": 167
+      }
+    },
+    {
+      "name": "贵阳",
+      "lat": 26.647,
+      "lng": 106.6302,
+      "now": {
+        "temp": 1,
+        "feels": -3,
+        "humidity": 89,
+        "wind": 5,
+        "dir": "北风",
+        "pressure": 886,
+        "vis": 10,
+        "condition": "多云",
+        "key": "partly",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 5,
+          "pop": 8
+        },
+        {
+          "time": "17:00",
+          "temp": 4,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 0,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -1,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 5,
+          "lo": 0
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 7,
+          "lo": -2
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 10,
+          "lo": -2
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 12,
+          "lo": 0
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 2
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 16,
+          "lo": 6
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 8,
+          "lo": 2
+        }
+      ],
+      "air": {
+        "aqi": 73,
+        "pm25": 25,
+        "pm10": 25
+      }
+    },
+    {
+      "name": "昆明",
+      "lat": 25.0389,
+      "lng": 102.7183,
+      "now": {
+        "temp": 5,
+        "feels": 2,
+        "humidity": 76,
+        "wind": 3,
+        "dir": "东北风",
+        "pressure": 818,
+        "vis": 12,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 5,
+          "pop": 8
+        },
+        {
+          "time": "11:00",
+          "temp": 7,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 9,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 4,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 11,
+          "lo": 5
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 10,
+          "lo": 4
+        },
+        {
+          "date": "周日",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 16,
+          "lo": 2
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 23,
+          "lo": 4
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 24,
+          "lo": 7
+        },
+        {
+          "date": "周三",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 24,
+          "lo": 10
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 22,
+          "lo": 8
+        }
+      ],
+      "air": {
+        "aqi": 102,
+        "pm25": 23,
+        "pm10": 23
+      }
+    },
+    {
+      "name": "拉萨",
+      "lat": 29.652,
+      "lng": 91.1721,
+      "now": {
+        "temp": 1,
+        "feels": -3,
+        "humidity": 40,
+        "wind": 1,
+        "dir": "东风",
+        "pressure": 659,
+        "vis": 59,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 6,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 10,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 5,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 3,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 11,
+          "lo": 1
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 11,
+          "lo": 2
+        },
+        {
+          "date": "周日",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 12,
+          "lo": 2
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 10,
+          "lo": 1
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 10,
+          "lo": -2
+        },
+        {
+          "date": "周三",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 9,
+          "lo": -6
+        },
+        {
+          "date": "周四",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 9,
+          "lo": -2
+        }
+      ],
+      "air": {
+        "aqi": 37,
+        "pm25": 11,
+        "pm10": 12
+      }
+    },
+    {
+      "name": "西安",
+      "lat": 34.3416,
+      "lng": 108.9398,
+      "now": {
+        "temp": -1,
+        "feels": -7,
+        "humidity": 41,
+        "wind": 4,
+        "dir": "西风",
+        "pressure": 998,
+        "vis": 20,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -1,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": 1,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": 3,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": 2,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": 0,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -2,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -3,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -4,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 3,
+          "lo": -3
+        },
+        {
+          "date": "周六",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 3,
+          "lo": -4
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 5,
+          "lo": -5
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 6,
+          "lo": -3
+        },
+        {
+          "date": "周二",
+          "key": "partly",
+          "cond": "晴间多云",
+          "hi": 6,
+          "lo": -3
+        },
+        {
+          "date": "周三",
+          "key": "partly",
+          "cond": "多云",
+          "hi": 8,
+          "lo": -2
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 8,
+          "lo": 1
+        }
+      ],
+      "air": {
+        "aqi": 152,
+        "pm25": 43,
+        "pm10": 46
+      }
+    },
+    {
+      "name": "兰州",
+      "lat": 36.0611,
+      "lng": 103.8343,
+      "now": {
+        "temp": -11,
+        "feels": -15,
+        "humidity": 72,
+        "wind": 1,
+        "dir": "西风",
+        "pressure": 864,
+        "vis": 17,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -11,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -8,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -5,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -4,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -8,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -9,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -11,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -14,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -4,
+          "lo": -11
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -5,
+          "lo": -14
+        },
+        {
+          "date": "周日",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -2,
+          "lo": -12
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": -1,
+          "lo": -10
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 0,
+          "lo": -11
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -1,
+          "lo": -10
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 0,
+          "lo": -10
+        }
+      ],
+      "air": {
+        "aqi": 101,
+        "pm25": 31,
+        "pm10": 33
+      }
+    },
+    {
+      "name": "西宁",
+      "lat": 36.6171,
+      "lng": 101.7782,
+      "now": {
+        "temp": -16,
+        "feels": -20,
+        "humidity": 85,
+        "wind": 1,
+        "dir": "东南风",
+        "pressure": 784,
+        "vis": 1,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -16,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -14,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -11,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -10,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -14,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -16,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -17,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -18,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "snow",
+          "cond": "小雪",
+          "hi": -10,
+          "lo": -17
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": -10,
+          "lo": -20
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "多云",
+          "hi": -2,
+          "lo": -19
+        },
+        {
+          "date": "周一",
+          "key": "partly",
+          "cond": "多云",
+          "hi": -1,
+          "lo": -14
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": 2,
+          "lo": -16
+        },
+        {
+          "date": "周三",
+          "key": "snow",
+          "cond": "小雪",
+          "hi": -6,
+          "lo": -12
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": -2,
+          "lo": -18
+        }
+      ],
+      "air": {
+        "aqi": 107,
+        "pm25": 35,
+        "pm10": 36
+      }
+    },
+    {
+      "name": "银川",
+      "lat": 38.4872,
+      "lng": 106.2309,
+      "now": {
+        "temp": -17,
+        "feels": -23,
+        "humidity": 60,
+        "wind": 4,
+        "dir": "东风",
+        "pressure": 909,
+        "vis": 25,
+        "condition": "晴",
+        "key": "sunny",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -18,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -13,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -10,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -12,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -14,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -15,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -17,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -18,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -10,
+          "lo": -18
+        },
+        {
+          "date": "周六",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -8,
+          "lo": -22
+        },
+        {
+          "date": "周日",
+          "key": "partly",
+          "cond": "多云",
+          "hi": -2,
+          "lo": -19
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -2,
+          "lo": -16
+        },
+        {
+          "date": "周二",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": 0,
+          "lo": -14
+        },
+        {
+          "date": "周三",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -2,
+          "lo": -12
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -2,
+          "lo": -14
+        }
+      ],
+      "air": {
+        "aqi": 111,
+        "pm25": 42,
+        "pm10": 56
+      }
+    },
+    {
+      "name": "乌鲁木齐",
+      "lat": 43.8256,
+      "lng": 87.6168,
+      "now": {
+        "temp": -22,
+        "feels": -27,
+        "humidity": 69,
+        "wind": 1,
+        "dir": "西南风",
+        "pressure": 945,
+        "vis": 20,
+        "condition": "晴间多云",
+        "key": "partly",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": -22,
+          "pop": 0
+        },
+        {
+          "time": "11:00",
+          "temp": -21,
+          "pop": 0
+        },
+        {
+          "time": "14:00",
+          "temp": -20,
+          "pop": 0
+        },
+        {
+          "time": "17:00",
+          "temp": -20,
+          "pop": 0
+        },
+        {
+          "time": "20:00",
+          "temp": -22,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": -24,
+          "pop": 0
+        },
+        {
+          "time": "02:00",
+          "temp": -25,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": -26,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -19,
+          "lo": -24
+        },
+        {
+          "date": "周六",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": -18,
+          "lo": -26
+        },
+        {
+          "date": "周日",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -13,
+          "lo": -20
+        },
+        {
+          "date": "周一",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -11,
+          "lo": -18
+        },
+        {
+          "date": "周二",
+          "key": "overcast",
+          "cond": "阴",
+          "hi": -10,
+          "lo": -16
+        },
+        {
+          "date": "周三",
+          "key": "sunny",
+          "cond": "晴",
+          "hi": -11,
+          "lo": -17
+        },
+        {
+          "date": "周四",
+          "key": "overcast",
+          "cond": "雾",
+          "hi": -13,
+          "lo": -18
+        }
+      ],
+      "air": {
+        "aqi": 161,
+        "pm25": 37,
+        "pm10": 38
+      }
+    },
+    {
+      "name": "中国香港",
+      "lat": 22.3193,
+      "lng": 114.1694,
+      "now": {
+        "temp": 14,
+        "feels": 10,
+        "humidity": 75,
+        "wind": 7,
+        "dir": "北风",
+        "pressure": 1020,
+        "vis": 16,
+        "condition": "阴",
+        "key": "overcast",
+        "precipitation": 0.0
+      },
+      "hourly": [
+        {
+          "time": "08:00",
+          "temp": 14,
+          "pop": 37
+        },
+        {
+          "time": "11:00",
+          "temp": 14,
+          "pop": 35
+        },
+        {
+          "time": "14:00",
+          "temp": 15,
+          "pop": 6
+        },
+        {
+          "time": "17:00",
+          "temp": 14,
+          "pop": 10
+        },
+        {
+          "time": "20:00",
+          "temp": 13,
+          "pop": 0
+        },
+        {
+          "time": "23:00",
+          "temp": 12,
+          "pop": 2
+        },
+        {
+          "time": "02:00",
+          "temp": 11,
+          "pop": 0
+        },
+        {
+          "time": "05:00",
+          "temp": 10,
+          "pop": 0
+        }
+      ],
+      "daily": [
+        {
+          "date": "今天",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 20,
           "lo": 12
         },
         {
@@ -3666,8 +3659,8 @@
           "date": "周二",
           "key": "rain",
           "cond": "毛毛雨",
-          "hi": 21,
-          "lo": 15
+          "hi": 19,
+          "lo": 13
         },
         {
           "date": "周三",
@@ -3675,12 +3668,19 @@
           "cond": "毛毛雨",
           "hi": 21,
           "lo": 17
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 24,
+          "lo": 16
         }
       ],
       "air": {
-        "aqi": 162,
-        "pm25": 64,
-        "pm10": 65
+        "aqi": 152,
+        "pm25": 18,
+        "pm10": 18
       }
     },
     {
@@ -3688,79 +3688,72 @@
       "lat": 22.1987,
       "lng": 113.5439,
       "now": {
-        "temp": 17,
-        "feels": 17,
+        "temp": 14,
+        "feels": 12,
         "humidity": 82,
-        "wind": 3,
-        "dir": "西北风",
-        "pressure": 1018,
-        "vis": 16,
-        "condition": "多云",
-        "key": "partly",
+        "wind": 6,
+        "dir": "北风",
+        "pressure": 1019,
+        "vis": 12,
+        "condition": "阴",
+        "key": "overcast",
         "precipitation": 0.0
       },
       "hourly": [
         {
           "time": "08:00",
-          "temp": 16,
-          "pop": 4
+          "temp": 14,
+          "pop": 57
         },
         {
           "time": "11:00",
-          "temp": 20,
-          "pop": 0
+          "temp": 15,
+          "pop": 43
         },
         {
           "time": "14:00",
-          "temp": 22,
-          "pop": 0
+          "temp": 15,
+          "pop": 8
         },
         {
           "time": "17:00",
-          "temp": 21,
+          "temp": 14,
           "pop": 0
         },
         {
           "time": "20:00",
-          "temp": 17,
-          "pop": 0
+          "temp": 14,
+          "pop": 2
         },
         {
           "time": "23:00",
-          "temp": 16,
+          "temp": 13,
           "pop": 0
         },
         {
           "time": "02:00",
-          "temp": 16,
-          "pop": 2
+          "temp": 12,
+          "pop": 0
         },
         {
           "time": "05:00",
-          "temp": 15,
-          "pop": 6
+          "temp": 11,
+          "pop": 0
         }
       ],
       "daily": [
         {
           "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 22,
-          "lo": 16
-        },
-        {
-          "date": "周五",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 19,
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 18,
           "lo": 13
         },
         {
           "date": "周六",
           "key": "overcast",
           "cond": "阴",
-          "hi": 15,
+          "hi": 14,
           "lo": 9
         },
         {
@@ -3768,7 +3761,7 @@
           "key": "sunny",
           "cond": "晴",
           "hi": 14,
-          "lo": 7
+          "lo": 6
         },
         {
           "date": "周一",
@@ -3779,10 +3772,10 @@
         },
         {
           "date": "周二",
-          "key": "rain",
-          "cond": "毛毛雨",
-          "hi": 19,
-          "lo": 12
+          "key": "overcast",
+          "cond": "阴",
+          "hi": 18,
+          "lo": 14
         },
         {
           "date": "周三",
@@ -3790,12 +3783,19 @@
           "cond": "毛毛雨",
           "hi": 20,
           "lo": 16
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 24,
+          "lo": 17
         }
       ],
       "air": {
-        "aqi": 128,
-        "pm25": 33,
-        "pm10": 34
+        "aqi": 132,
+        "pm25": 11,
+        "pm10": 11
       }
     },
     {
@@ -3803,69 +3803,62 @@
       "lat": 25.033,
       "lng": 121.5654,
       "now": {
-        "temp": 23,
-        "feels": 24,
-        "humidity": 81,
-        "wind": 4,
-        "dir": "东风",
-        "pressure": 1020,
-        "vis": 20,
-        "condition": "晴",
-        "key": "sunny",
-        "precipitation": 0.0
+        "temp": 19,
+        "feels": 21,
+        "humidity": 89,
+        "wind": 3,
+        "dir": "东北风",
+        "pressure": 1019,
+        "vis": 10,
+        "condition": "毛毛雨",
+        "key": "rain",
+        "precipitation": 0.03
       },
       "hourly": [
         {
           "time": "08:00",
-          "temp": 22,
-          "pop": 0
+          "temp": 19,
+          "pop": 65
         },
         {
           "time": "11:00",
-          "temp": 25,
-          "pop": 0
+          "temp": 17,
+          "pop": 94
         },
         {
           "time": "14:00",
-          "temp": 26,
-          "pop": 0
+          "temp": 16,
+          "pop": 98
         },
         {
           "time": "17:00",
-          "temp": 23,
-          "pop": 0
+          "temp": 14,
+          "pop": 94
         },
         {
           "time": "20:00",
-          "temp": 21,
-          "pop": 0
+          "temp": 13,
+          "pop": 92
         },
         {
           "time": "23:00",
-          "temp": 20,
-          "pop": 0
+          "temp": 13,
+          "pop": 71
         },
         {
           "time": "02:00",
-          "temp": 18,
-          "pop": 0
+          "temp": 12,
+          "pop": 78
         },
         {
           "time": "05:00",
-          "temp": 20,
-          "pop": 12
+          "temp": 11,
+          "pop": 90
         }
       ],
       "daily": [
         {
           "date": "今天",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 26,
-          "lo": 19
-        },
-        {
-          "date": "周五",
           "key": "rain",
           "cond": "毛毛雨",
           "hi": 20,
@@ -3888,28 +3881,35 @@
         {
           "date": "周一",
           "key": "partly",
-          "cond": "晴间多云",
-          "hi": 20,
-          "lo": 9
+          "cond": "多云",
+          "hi": 21,
+          "lo": 10
         },
         {
           "date": "周二",
           "key": "overcast",
           "cond": "阴",
-          "hi": 25,
+          "hi": 24,
           "lo": 14
         },
         {
           "date": "周三",
-          "key": "overcast",
-          "cond": "阴",
-          "hi": 26,
-          "lo": 17
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 25,
+          "lo": 18
+        },
+        {
+          "date": "周四",
+          "key": "rain",
+          "cond": "毛毛雨",
+          "hi": 23,
+          "lo": 16
         }
       ],
       "air": {
-        "aqi": 59,
-        "pm25": 15,
+        "aqi": 63,
+        "pm25": 14,
         "pm10": 18
       }
     }
@@ -3928,8 +3928,8 @@
       "source": "中国天气网"
     },
     {
-      "title": "中东部气温将陆续降至低点 南方有大范围阴雨",
-      "url": "http://news.weather.com.cn/2026/12/4907129.shtml",
+      "title": "年末寒潮最冷时段到来 大部地区雨雪稀少",
+      "url": "http://news.weather.com.cn/2026/12/4908456.shtml",
       "date": "2026-12",
       "source": "中国天气网"
     },
@@ -3987,6 +3987,5 @@
       "date": "2026-12",
       "source": "中国天气网"
     }
-  ],
-  "news_updated_at": "2026-12-25 07:40:31"
+  ]
 }
